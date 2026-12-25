@@ -1,14 +1,693 @@
 {
-  "updated_at": "2026-12-25T15:43:33.284436+00:00",
+  "updated_at": "2026-12-25T23:26:10.024389+00:00",
   "topics": [
     {
-      "title": "Christmas: No Nigerian’s blood worth politicians’ ambition — CAN",
-      "url": "https://www.vanguardngr.com/2026/12/christmas-no-nigerians-blood-worth-politicians-ambition-can/",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "category": "International",
+      "source": "BBC News",
+      "published_at": "2026-12-25T23:21:36+00:00",
+      "publisher": "BBC News",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Finland reports new suspected Russian plane violation",
+      "url": "https://punchng.com/finland-reports-new-suspected-russian-plane-violation/?utm_source=rss.punchng.com&utm_medium=web",
+      "category": "Nigeria",
+      "source": "Punch",
+      "published_at": "2026-12-25T23:16:00+00:00",
+      "publisher": "Punch",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T23:08:46+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Russia-Ukraine Christmas truce ends after 48 hours",
+      "url": "https://punchng.com/russia-ukraine-christmas-truce-ends-after-48-hours/?utm_source=rss.punchng.com&utm_medium=web",
+      "category": "Nigeria",
+      "source": "Punch",
+      "published_at": "2026-12-25T23:07:52+00:00",
+      "publisher": "Punch",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "PHOTOS: Residents gather at Abuja City Gate for Christmas celebrations",
+      "url": "https://punchng.com/photos-residents-gather-at-abuja-city-gate-for-christmas-celebrations/?utm_source=rss.punchng.com&utm_medium=web",
+      "category": "Nigeria",
+      "source": "Punch",
+      "published_at": "2026-12-25T23:05:29+00:00",
+      "publisher": "Punch",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Jam’iyyun APGA da PDP sun jingine nasu, suna goyon bayan Kalu ya zarce a APC - Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanJ0cTczZkFIM1ZCZi1yNU8wX3U4VmFGM1BmanlYeGF2bzA5WE52aVF4VlNXYXBmYzEtNzhkSXlSOW5uajRZeWRSOHZ3U3ZBNXdBUTBoN1dJYXltZ0VocjZjNk5xN0JyamsxTDVnS1h0WFI0ZVV6NFFNNUNhY2NpVFluQ1BjczJOT05aY2Z0YVhEbzFWVHZuRlhqZnB3czZBUjJfNHY5U1ZJd0ppVGVvTmVRVkRzcy1aWnc?oc=5",
+      "category": "Nigeria",
+      "source": "Legit.ng",
+      "published_at": "2026-12-25T23:00:04+00:00",
+      "origin": "Google News site search",
+      "publisher": "Legit.ng",
+      "recency": "recent"
+    },
+    {
+      "title": "ADC in complete disarray after court ruling, Keyamo claims",
+      "url": "https://www.vanguardngr.com/2026/12/adc-in-complete-disarray-after-court-ruling-keyamo-claims/",
       "category": "Nigeria",
       "source": "Vanguard",
-      "published_at": "2026-12-25T15:40:40+00:00",
+      "published_at": "2026-12-25T22:59:05+00:00",
       "publisher": "Vanguard",
       "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Calabar stampede: City Boy Movement distances itself from fatal Christmas gathering",
+      "url": "https://punchng.com/calabar-stampede-city-boy-movement-distances-itself-from-fatal-christmas-gathering/?utm_source=rss.punchng.com&utm_medium=web",
+      "category": "Nigeria",
+      "source": "Punch",
+      "published_at": "2026-12-25T22:45:50+00:00",
+      "publisher": "Punch",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+      "url": "https://www.vanguardngr.com/2026/12/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T22:44:51+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Man accused of throwing twin babies out of window in Paris to face judge",
+      "url": "https://punchng.com/man-accused-of-throwing-twin-babies-out-of-window-in-paris-to-face-judge/?utm_source=rss.punchng.com&utm_medium=web",
+      "category": "Nigeria",
+      "source": "Punch",
+      "published_at": "2026-12-25T22:27:28+00:00",
+      "publisher": "Punch",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "PHOTOS: Kwankwaso’s son weds in Kano, Obi attends",
+      "url": "https://punchng.com/photos-kwankwasos-son-weds-in-kano-obi-attends/?utm_source=rss.punchng.com&utm_medium=web",
+      "category": "Nigeria",
+      "source": "Punch",
+      "published_at": "2026-12-25T22:16:46+00:00",
+      "publisher": "Punch",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Nigeria’s strength lies in unity, not religious differences — Gombe gov",
+      "url": "https://punchng.com/nigerias-strength-lies-in-unity-not-religious-differences-gombe-gov/?utm_source=rss.punchng.com&utm_medium=web",
+      "category": "Nigeria",
+      "source": "Punch",
+      "published_at": "2026-12-25T22:13:58+00:00",
+      "publisher": "Punch",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T22:13:39+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Man accused of throwing 3-month-old twins from window to face judge",
+      "url": "https://www.vanguardngr.com/2026/12/man-accused-of-throwing-3-month-old-twins-from-window-to-face-judge/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T22:13:28+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Peter Obi attends Kwankwaso’s son wedding in Kano",
+      "url": "https://www.vanguardngr.com/2026/12/peter-obi-attends-kwankwasos-son-wedding-in-kano/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T22:03:33+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T21:58:09+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "ADC Ruling Leaves Atiku’s Ballot Status Unresolved",
+      "url": "https://www.channelstv.com/2026/12/25/adc-ruling-leaves-atikus-ballot-status-unresolved/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T21:35:51+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Nigeria records 69.2bn spam calls as Truecaller blocks 48.9bn in 2026",
+      "url": "https://www.vanguardngr.com/2026/12/nigeria-records-69-2bn-spam-calls-as-truecaller-blocks-48-9bn-in-2026/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T21:26:50+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Take the peace of Christmas into 2027 election, Mbah charges politicians",
+      "url": "https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html",
+      "category": "Nigeria",
+      "source": "Premium Times",
+      "published_at": "2026-12-25T21:26:02+00:00",
+      "publisher": "Premium Times",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "[VIDEO] ‘We’ve Done Our Bit,’ Tunde Bakare Urges Youths To Speak Against Bad Governance",
+      "url": "https://www.channelstv.com/2026/12/25/video-weve-done-our-bit-tunde-bakare-urges-youths-to-speak-against-bad-governance/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T21:24:38+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "IGP condoles victims of Calabar stampede, orders investigation",
+      "url": "https://www.vanguardngr.com/2026/12/igp-orders-probe-into-calabar-christmas-day-stampede-mourns-19-victims/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T21:19:24+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "category": "International",
+      "source": "BBC News",
+      "published_at": "2026-12-25T21:15:05+00:00",
+      "publisher": "BBC News",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Chibok girls: ‘Nigeria must not stop looking for our daughters’ — Parents",
+      "url": "https://www.vanguardngr.com/2026/12/chibok-girls-nigeria-must-not-stop-looking-for-our-daughters-parents/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T21:10:12+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "City Boy Movement denies organising Calabar Christmas palliative distribution",
+      "url": "https://www.vanguardngr.com/2026/12/city-boy-movement-denies-organising-calabar-christmas-palliative-distribution/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T20:59:33+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T20:56:10+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T20:51:52+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Police Rescue 21 Kidnapped Children, Neutralise Several Bandits In Zamfara",
+      "url": "https://www.channelstv.com/2026/12/25/police-rescue-21-kidnapped-children-neutralise-several-bandits-in-zamfara/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T20:42:42+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "God Forbid We See Terrible Uproar By Poor People In Nigeria — Tunde Bakare",
+      "url": "https://www.channelstv.com/2026/12/25/god-forbid-we-see-terrible-uproar-by-poor-people-in-nigeria-tunde-bakare/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T20:30:52+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Tinubu condoles with Cross River over Calabar Christmas stampede",
+      "url": "https://www.vanguardngr.com/2026/12/tinubu-condoles-with-cross-river-over-calabar-christmas-stampede/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T20:27:02+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T20:18:38+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T20:12:52+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Calabar stampede: Police quiz, release Senator Ekpenyong",
+      "url": "https://www.vanguardngr.com/2026/12/just-incalabar-stampede-police-quiz-release-senator-ekpenyong/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T20:08:24+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Police neutralise bandit, recover rifle, arrest suspect over motorcyclist’s murder in Benue",
+      "url": "https://www.vanguardngr.com/2026/12/police-neutralise-bandit-recover-rifle-arrest-suspect-over-motorcyclists-murder-in-benue/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T20:04:43+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "One bandit killed as troops foil fresh attack in Plateau – Mutfwang",
+      "url": "https://www.vanguardngr.com/2026/12/one-bandit-killed-as-troops-foil-fresh-attack-in-plateau-mutfwang/",
+      "category": "Nigeria",
+      "source": "Vanguard",
+      "published_at": "2026-12-25T20:02:12+00:00",
+      "publisher": "Vanguard",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T19:45:43+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "category": "International",
+      "source": "BBC News",
+      "published_at": "2026-12-25T19:26:38+00:00",
+      "publisher": "BBC News",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "CitySports distributes 1,000 boots, seeks more support for grassroots football",
+      "url": "https://www.premiumtimesng.com/sports/football/934850-citysports-distributes-1000-boots-seeks-more-support-for-grassroots-football.html",
+      "category": "Nigeria",
+      "source": "Premium Times",
+      "published_at": "2026-12-25T19:19:20+00:00",
+      "publisher": "Premium Times",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T19:15:44+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T19:12:43+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "2027 Politics Watch: Atiku’s nomination hangs in balance, seven governors survive suit",
+      "url": "https://www.premiumtimesng.com/news/top-news/934812-2027-politics-watch-atikus-nomination-hangs-in-balance-seven-governors-survive-suit.html",
+      "category": "Nigeria",
+      "source": "Premium Times",
+      "published_at": "2026-12-25T19:10:11+00:00",
+      "publisher": "Premium Times",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Fact-Check: Nigeria’s Presidential Election Postponed to 22 January 2027? - Nigerian Democratic Report",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTkhUd0NRM0M4QVEtazk3WFRIN1NuYUpJNnlBTWdWdV9GeGI1Vko2WHNua3FFR290ektjcmxGWnQtZzF4M0IwQlBSUGtnb2N4Smx1amhZdE90QllCeEJnZ0lNSWtINmttS0pVZzlkaHdvanNwUWN3Z1BPOTRBNzVpQXU5dFZaM1NnSUZPUkU1OHJRekxwWUtYNG1n?oc=5",
+      "category": "Politics",
+      "source": "Nigerian Democratic Report",
+      "published_at": "2026-12-25T19:05:19+00:00",
+      "origin": "Google News RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "EFCC probes two suspects over ‘undeclared $432,600’ intercepted at Kano airport - TheCable",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1FaRnh4M2sza0JTTVNBQURlRXNYb05GWjdfZlRkbDdFcVFPcHVFNXVtV1VrVnhLLUdrNmZNY2Q2c1ZKdW1WWVZkZDE4OVBnYVB3cGtkM2N4RnhWdnlGUy1FRDVRVUZvQ2lBR3VHaVJ0aWtvN19MOWhuN1NqOF9WazctUGl4MlZ6ZTk2UENQMXMzeGZwYjZXckJSLWRuSHJKTFE?oc=5",
+      "category": "Nigeria",
+      "source": "TheCable",
+      "published_at": "2026-12-25T19:01:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "TheCable",
+      "recency": "recent"
+    },
+    {
+      "title": "South African 200m Record Holder Munyai Dies At 28",
+      "url": "https://www.channelstv.com/2026/12/25/south-african-200m-record-holder-munyai-dies-at-28/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T18:59:51+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "\"Tsoron shan kaye ne,\" Atiku ya dura kan APC bayan hukuncin kotun daukaka kara - Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOck1KODRFSUZJcENjRGxlNVQ0a3NTNThxNzhFWGZHWGhwa0IxdHU0N2d2N0FqNFBWZGJtd2w4UHY2d0ZYd25waWZEczB3WlRIRURWaGJ4ZnEwd0otTWFSMnJVc3RJMXlKUjR1MVdydDJhUmxvWUdfZnh4dmpHOFBSUXRYV0E5cTExaEMteXFJRG1kd1dMY2hxbjBlNzR6NFdScU9JNmc0WWNwWFdtdThjcHhreVcxT0VJZEFsMGp2SzZiQQ?oc=5",
+      "category": "Nigeria",
+      "source": "Legit.ng",
+      "published_at": "2026-12-25T18:55:48+00:00",
+      "origin": "Google News site search",
+      "publisher": "Legit.ng",
+      "recency": "recent"
+    },
+    {
+      "title": "Christmas: Shettima Reassures Nigerians Of FG’s Commitment To Security",
+      "url": "https://www.channelstv.com/2026/12/25/christmas-shettima-reassures-nigerians-of-fgs-commitment-to-security/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T18:47:02+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T18:45:31+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Tinubu Condoles With Cross River Over Christmas Palliative Distribution Stampede",
+      "url": "https://www.channelstv.com/2026/12/25/tinubu-condoles-with-cross-river-over-christmas-palliative-distribution-stampede/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T18:25:51+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+      "category": "International",
+      "source": "Al Jazeera",
+      "published_at": "2026-12-25T18:23:08+00:00",
+      "publisher": "Al Jazeera",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Tinubu To Inaugurate 11 Infrastructure Projects In FCT",
+      "url": "https://www.channelstv.com/2026/12/25/tinubu-to-inaugurate-11-infrastructure-projects-in-fct/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T18:14:41+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Safety Concerns Trigger Chery, Omoda Recalls – Regulators - LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeW1ZdVU2ZlpIQkdSMDFCeXFSZi14dFJncjdNakJpSVRZMGs5aVdNZURWQ1U5ZkU4dnRKakxOdW0tc2RwYk96RVUyQWdlUno1Q1ZPSURhWm9xSHYwU3dnY09hdjA2aVpZdnJKSGFRMkIxcDVndDNyaEJyVllqTGZnRTh1NA?oc=5",
+      "category": "Nigeria",
+      "source": "Leadership",
+      "published_at": "2026-12-25T18:08:51+00:00",
+      "origin": "Google News site search",
+      "publisher": "Leadership",
+      "recency": "recent"
+    },
+    {
+      "title": "19 Killed, Several Injured As Cross River Suffers Christmas Day Stampede",
+      "url": "https://www.channelstv.com/2026/12/25/19-killed-several-injured-as-cross-river-suffers-christmas-day-stampede/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T18:01:24+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Christmas holiday: Nigerian box office ticket sales hit N2 billion in 7 days",
+      "url": "https://nairametrics.com/2026/12/25/christmas-holiday-nigerian-box-office-ticket-sales-hit-n2-billion-in-7-days/",
+      "category": "Nigeria",
+      "source": "Nairametrics",
+      "published_at": "2026-12-25T18:01:18+00:00",
+      "publisher": "Nairametrics",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Haske’s APM Assures Adamawa Youths, Supporters of Ballot Representation - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXYwbUgzcF9NS0VYNThaSExHcDZkUWxDajVzRTNTNHZIOHdacmk4Q25YalR3cmVxTjhRTnJGYlpnRmRuRVNVVnNMVkNSMmNScWdpdThhN09id0VubVJZU3EwSGhHa1p5bWNfTDZOWmJvdkdfWHhZXzg5cDFHLUpDXzV0RXN3ZWQtUm9QUDFyM1FtaW90MktOZEtyRGRzWlJQ?oc=5",
+      "category": "Nigeria",
+      "source": "The Guardian Nigeria",
+      "published_at": "2026-12-25T17:59:33+00:00",
+      "origin": "Google News site search",
+      "publisher": "The Guardian Nigeria",
+      "recency": "recent"
+    },
+    {
+      "title": "Thousands Of Flights Cancelled, Delayed AS US Storm Throws Christmas Travel Into Choas",
+      "url": "https://www.channelstv.com/2026/12/25/thousands-of-flights-cancelled-delayed-as-us-storm-throws-christmas-travel-into-choas/",
+      "category": "Nigeria",
+      "source": "Channels Television",
+      "published_at": "2026-12-25T17:54:49+00:00",
+      "publisher": "Channels Television",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "2027: Islamic scholar urges Nigerians to vote for competent, trustworthy leaders - Peoples Gazette Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWFCMDJMLTRYYjFyYTBzaEtzUnJvQ0VYdG1UejJiWXh5MjhpdzJ1NmNNbTlhQUlhMGVyN3FscjBrSUNaODZiWHZ1dHlPSnY0MnB0cFp1NjZHekFFWlg1V2xweGpGa25fb2pCMjBJemNEeC1jZW9pYTcyb0dYb0Nzd3RaZVVxR0ltbFFrbjc1TG13MnJreVZlMnB0VU8ta3dlUm1KTg?oc=5",
+      "category": "Nigeria",
+      "source": "Peoples Gazette",
+      "published_at": "2026-12-25T17:53:21+00:00",
+      "origin": "Google News site search",
+      "publisher": "Peoples Gazette",
+      "recency": "recent"
+    },
+    {
+      "title": "Christmas In Darkness: Enugu State Residents Lament Prolonged EEDC Blackout - Sahara Reporters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWU4bF93aVIzMmhLZlN3QjM2X2VVNU8zZUxzYTg4QkplNXJmM18ycXA1R2pPWFpvbWFOcThLeG9HQlR2bG91VjZzazYwaGFrZnNGb3FWREdkSlB4MTBud2R6dkRhOTNRUDlOQ0hJUEo0MDloVWZ6cU1KWWYwLXg0cGRrcGVCRmd3TDNVV1VfQnhjb1NFdkZ2UU0zWnNxVVZ5aHZXcEpteXlZRGhUVUVN?oc=5",
+      "category": "Nigeria",
+      "source": "Sahara Reporters",
+      "published_at": "2026-12-25T17:50:08+00:00",
+      "origin": "Google News site search",
+      "publisher": "Sahara Reporters",
+      "recency": "recent"
+    },
+    {
+      "title": "Calabar Stampede: Falana Calls for Probe, Prosecution of Those Responsible - THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGxOTTNnRVdZLXhhNURGVVNhamZOSmJCMlFaelJPOERhOXdNckFPbEVwTFVjTVZabGV1YnY0SktEVEh2Q095NlVlRTdiakV4VWRMcmtSZU04Z21Vc1MyUHFUMDNlNjBaYjJFMFhTd1IxTDcxTmtnd3dZVW0ydmtBNG1CeHY0Wmwya2VZcTdUV0RhdURObmhScThJdW5rWi1ScTlQa1ZCcDBQZkZKaGd6TE1B?oc=5",
+      "category": "Nigeria",
+      "source": "THISDAY",
+      "published_at": "2026-12-25T17:43:41+00:00",
+      "origin": "Google News site search",
+      "publisher": "THISDAY",
+      "recency": "recent"
+    },
+    {
+      "title": "Tinubu zai gana da manyan Arewa maso Gabas ranar 30 da Disamba - Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNci1GbGpENXFGekxkT0ZxbS03Q29ObWFRaWhkRHdjVFY0Q3ZsbmZmcUVEdmtLbm5keEk1VHVQSTFidFczMnlPRnJ2ZlNBX3BJRktCT0pDMFdNYTZ1VWNHdU9hZTFUVVdBbWttc2xLb2Y0M0FINy1URU9wWVNaSk9WSER0U2hzN2JCbjlFX2xiQ3VvcmlRUElzQktVcldIRU1R?oc=5",
+      "category": "Nigeria",
+      "source": "Legit.ng",
+      "published_at": "2026-12-25T17:31:15+00:00",
+      "origin": "Google News site search",
+      "publisher": "Legit.ng",
+      "recency": "recent"
+    },
+    {
+      "title": "2026 Recap: ‘Call of My Life’, ‘Monica 2’, ‘Agbara Nla’, others that shaped Nollywood’s biggest moments",
+      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934780-2026-recap-call-of-my-life-monica-2-agbara-nla-others-that-shaped-nollywoods-biggest-moments.html",
+      "category": "Nigeria",
+      "source": "Premium Times",
+      "published_at": "2026-12-25T17:12:04+00:00",
+      "publisher": "Premium Times",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "'I could do what Ronaldo did' — Hazard doubles down on claim - Pulse Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2gtOUVmX1VJVXN2UTR3ZHdYMlZCMHVobXcwS3F2ZnpsTEVhZzY4RzhNTXBVWkRSWHcyTHY5ZXJWVHpkdFJjR1lPQnpsdFU2M3lEaG5ONUx0dFRlMHpGT0draTZmSm5fQnBfSFNDbzZvOWU1Y1VlV1YyMldYbE9oWWhoS3hYSlE5WS1nQzNteGZ3aGJVVmNOUVVTMlI?oc=5",
+      "category": "Nigeria",
+      "source": "Pulse Nigeria",
+      "published_at": "2026-12-25T17:01:58+00:00",
+      "origin": "Google News site search",
+      "publisher": "Pulse Nigeria",
+      "recency": "recent"
+    },
+    {
+      "title": "NSCDC arrests minor, 22 suspects over ‘illegal mining’ in Ondo - TheCable",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0VnZmRDRG4xRGtOeXFwaGhqZl94U3gxMW0tRGw1N1hXMlRUU1o3bWwydkxnR1BSTGpGeHFuVEw5R3dpejdjVV9mMWpYSFBHVDNMUzYzb3F3b21XV2E3SUZKZ2Q3UEtNU0kwNVZBWmprTzRUcEoxellyU0F4eW1DaWVrSjJ2MDZ3eGktdw?oc=5",
+      "category": "Nigeria",
+      "source": "TheCable",
+      "published_at": "2026-12-25T16:56:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "TheCable",
+      "recency": "recent"
+    },
+    {
+      "title": "From Ita-Osanyin to Okemosan: Abiodun reflects on God’s grace at Christmas",
+      "url": "https://www.premiumtimesng.com/news/934781-from-ita-osanyin-to-okemosan-abiodun-reflects-on-gods-grace-at-christmas.html",
+      "category": "Nigeria",
+      "source": "Premium Times",
+      "published_at": "2026-12-25T16:49:57+00:00",
+      "publisher": "Premium Times",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "Six killed, houses burnt in fresh B/Haram attack on Adamawa communities - Daily Trust",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbENqdUVmRnk1ZEZhcEpVZ2lOajFxbTIxeE5teGw1QWg1UnlqenFFSlhKLVN3VVBaNHQ1c05WMVlXRG44MVY5Y2x4SzhpVVhxbXN0ZS03bnNZREttWDhLUUhyTWtweUVGamZvaVJleHlUcG4xSGplcDFXN3JIb3hRZjMxUnYyb2cwWmlPVjhBNndEaUtFM2NwUURn?oc=5",
+      "category": "Nigeria",
+      "source": "Daily Trust",
+      "published_at": "2026-12-25T16:45:50+00:00",
+      "origin": "Google News site search",
+      "publisher": "Daily Trust",
+      "recency": "recent"
+    },
+    {
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "category": "International",
+      "source": "BBC News",
+      "published_at": "2026-12-25T16:09:00+00:00",
+      "publisher": "BBC News",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "ANALYSIS: How Nigeria’s sports sector fared under Tinubu",
+      "url": "https://www.premiumtimesng.com/features-and-interviews/934742-analysis-how-nigerias-sports-sector-fared-under-tinubu.html",
+      "category": "Nigeria",
+      "source": "Premium Times",
+      "published_at": "2026-12-25T16:00:04+00:00",
+      "publisher": "Premium Times",
+      "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "GOOD MORNING NIGERIA | Friday, December 25, 2026 - nta.ng",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUNuUVU4dENjRm5KMHpiVXh4Zl9ob3J2X1lBZ0Y3TFNXeGg3UW5ZZEpBMDFHZU90Y1hnSjNoMXVFVXZaNGRnOTlTRHYwakU5TGZpRkt6RmczT0doNjBPQnhJeFd0ZnNGdDh3Vkw0RGtsZmNpM3djNlhTRGNxWXAwS0dVZw?oc=5",
+      "category": "Nigeria",
+      "source": "NTA",
+      "published_at": "2026-12-25T16:00:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "NTA",
+      "recency": "recent"
+    },
+    {
+      "title": "Police Rescue 21 Children, Kill Bandits In Zamfara - LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iQWVmek1MWG9td0hKa2pQUm5LMHMzcTdPRGxPN2ZqNFJseFF2YW5Ec1AydW00d25QdnE0dEZPYzZsYW03WnptQmYzQVlmbkNXUk5iQVV0aEpyUDM1dnZPVGNYdVhQUExfalpaR2dMamJkLUZrR19hbmdIY1E?oc=5",
+      "category": "Nigeria",
+      "source": "Leadership",
+      "published_at": "2026-12-25T15:59:09+00:00",
+      "origin": "Google News site search",
+      "publisher": "Leadership",
+      "recency": "recent"
+    },
+    {
+      "title": "Christmas: Alkali Urges Nigerians To Embrace Peace, Unity - LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzJ5djVSbHFoNURIMmdXbkJhV3VoNUsxYnNBRmRhUXdIQWVESF9taW5Pc0lXVVBkMi10VDBUdzg4aE1QQ21IYldPdEpsaUxGbl9GblYzOGRDS3FBVV9EalVXdE9HUkcyRGljTDRXV1RQVjJ5Y0Fna3NrLWM3N25SeFVZYm4?oc=5",
+      "category": "Nigeria",
+      "source": "Leadership",
+      "published_at": "2026-12-25T15:46:47+00:00",
+      "origin": "Google News site search",
+      "publisher": "Leadership",
+      "recency": "recent"
+    },
+    {
+      "title": "No casualty as train collides with BRT bus in Lagos on Christmas Day - TheCable",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVUg3MTkwbDh3VXRhdnl0QjM5eG5iYjVfZi00cGtrOG1sNm8xdVBnUGlxVGs3LURGVk9wLXpxM0pDenhjTXpEQWI1NzVwaVhrdVZGR211ZVdfMzJ6eXVQVUJ2Z0UzRVVuNWZkc0RCbUdnbS1hZm9acUJ5VjE3OG9rNlhyakYyc3VFSUFmS2ViQlV2emVETWtvTg?oc=5",
+      "category": "Nigeria",
+      "source": "TheCable",
+      "published_at": "2026-12-25T15:45:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "TheCable",
       "recency": "recent"
     },
     {
@@ -22,46 +701,6 @@
       "recency": "recent"
     },
     {
-      "title": "Omo-Agege demands justice for slain Delta residents",
-      "url": "https://punchng.com/omo-agege-demands-justice-for-slain-delta-residents/?utm_source=rss.punchng.com&utm_medium=web",
-      "category": "Nigeria",
-      "source": "Punch",
-      "published_at": "2026-12-25T15:37:34+00:00",
-      "publisher": "Punch",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "New technology Must Not ‘Eclipse’ Our humanity, Says King Charles III",
-      "url": "https://www.channelstv.com/2026/12/25/new-technology-must-not-eclipse-our-humanity-says-king-charles-iii/",
-      "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T15:32:44+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Christmas: Otti, Kalu urge Nigerians to show love, unity",
-      "url": "https://punchng.com/christmas-otti-kalu-urge-nigerians-to-show-love-unity/?utm_source=rss.punchng.com&utm_medium=web",
-      "category": "Nigeria",
-      "source": "Punch",
-      "published_at": "2026-12-25T15:21:41+00:00",
-      "publisher": "Punch",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Tinubu approves inauguration of 11 completed projects in FCT - TheCable",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFNVT2pPOGNQNmUwYVFGUmhKelJZUU0teGtZWEJILVZGZEVwUkdtd29fUXlnQl95V1AzaVpOVG1TRmVhcUVyc0h2azZOZVNvblNCck9JaDhRWTM5Z0RLMlNLOV9yMkNKR3o0dXdRNlVKQW85eEtOTWVpYU1NbzEtcWt6X2tYWE1CVUhfTkZXblViNHY4cmd3R1BRNXlVUkk1VUE?oc=5",
-      "category": "Nigeria",
-      "source": "TheCable",
-      "published_at": "2026-12-25T15:21:00+00:00",
-      "origin": "Google News site search",
-      "publisher": "TheCable",
-      "recency": "recent"
-    },
-    {
       "title": "HAJJ 2027: Nigeria secures three-year transition to private Hajj operators",
       "url": "https://www.premiumtimesng.com/news/top-news/934766-hajj-2027-nigeria-secures-three-year-transition-to-private-hajj-operators.html",
       "category": "Nigeria",
@@ -72,33 +711,13 @@
       "recency": "recent"
     },
     {
-      "title": "Christmas: NSCIA seeks peaceful, credible 2027 polls, religious tolerance",
-      "url": "https://punchng.com/christmas-nscia-seeks-peaceful-credible-2027-polls-religious-tolerance/?utm_source=rss.punchng.com&utm_medium=web",
+      "title": "Christmas: 19 killed in Calabar rice stampede - Daily Trust",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NNjdjekhMZklod3RRVU8tSDU1cks1OFFRQ25rMl9wT3R5WUl1WmZvbW9aOEFfOWxuc0dUN0RUNkVoX1BCY2oxcDgxdGhQQllnMXczdjdmNDNkSjkwTDQyUXNSb2ZkbENUUzNWSVVHRllfRW1GU3E4?oc=5",
       "category": "Nigeria",
-      "source": "Punch",
-      "published_at": "2026-12-25T15:20:31+00:00",
-      "publisher": "Punch",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Obi Visits Yelewata For Christmas, Donates ₦13m",
-      "url": "https://www.channelstv.com/2026/12/25/obi-visits-yelewata-for-christmas-donates-%e2%82%a613m/",
-      "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T15:16:03+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Europe’s far right says it is saving Christmas; but from whom?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T15:11:51+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
+      "source": "Daily Trust",
+      "published_at": "2026-12-25T15:15:51+00:00",
+      "origin": "Google News site search",
+      "publisher": "Daily Trust",
       "recency": "recent"
     },
     {
@@ -108,26 +727,6 @@
       "source": "Premium Times",
       "published_at": "2026-12-25T15:11:31+00:00",
       "publisher": "Premium Times",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T15:10:00+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Nigerian box office records first ₦2bn week, highest-ever cinema admissions",
-      "url": "https://www.vanguardngr.com/2026/12/nigerian-box-office-records-first-%e2%82%a62bn-week-highest-ever-cinema-admissions/",
-      "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T15:07:05+00:00",
-      "publisher": "Vanguard",
       "origin": "direct RSS",
       "recency": "recent"
     },
@@ -142,23 +741,23 @@
       "recency": "recent"
     },
     {
-      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T15:02:20+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
+      "title": "Lagos State Tightens Electricity Market Regulations For Improved Service Delivery - LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUERJczJwQlZyVVVRU3RtNjdLY1lQbVA0b1Mwazc1LUVBMHFDdEF1SDVRRXVlSUV1RDd1MzFRTVNQN3BucWVndGpoejZ6VlA2aV93aG5VRjhfZUY2VGgtdW51dU9XSUZTdllpb0JsS0YzbE1DT294aXBUTWlPcG1tQ1ZuYnFYb3JFVVFzRWM5ams5clpYLVR6REFGM3VxUUd6STRGRm5qRQ?oc=5",
+      "category": "Nigeria",
+      "source": "Leadership",
+      "published_at": "2026-12-25T15:01:16+00:00",
+      "origin": "Google News site search",
+      "publisher": "Leadership",
       "recency": "recent"
     },
     {
-      "title": "3 Premier League stars announce baby news in Christmas celebrations",
-      "url": "https://www.vanguardngr.com/2026/12/3-premier-league-stars-announce-baby-news-in-christmas-celebrations/",
+      "title": "2027: Cross River has no business with opposition, Tinubu is our only hope, says Otu’s Aide - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnZ1NEVyRDlKcjl0cEdVQTFmcHJRQ0pPbG1yZ0Q2di1SdDUzWHVmX2lMd3FQem5jdnVPV0p6b0VObWxSTWtWZFFDd2NIZVBwMUJtVUJPd1lSdmp0NGhTZG9NTzhBemszbEVVd21Qa2xZaFNYY0RDamNnb21uZjNWUkI5LTRiaUI1SHM4Tl80dURRWjlVYVU5Vk5WTUYzUE82aEdrRm1RaVgtelFuSEh1V1Q1NGNoRDdH?oc=5",
       "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T14:52:42+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
+      "source": "The Guardian Nigeria",
+      "published_at": "2026-12-25T14:52:08+00:00",
+      "origin": "Google News site search",
+      "publisher": "The Guardian Nigeria",
       "recency": "recent"
     },
     {
@@ -168,16 +767,6 @@
       "source": "Premium Times",
       "published_at": "2026-12-25T14:51:03+00:00",
       "publisher": "Premium Times",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Floods kill 115, leave 12 missing in DR Congo capital",
-      "url": "https://punchng.com/floods-kill-115-leave-12-missing-in-dr-congo-capital/?utm_source=rss.punchng.com&utm_medium=web",
-      "category": "Nigeria",
-      "source": "Punch",
-      "published_at": "2026-12-25T14:50:15+00:00",
-      "publisher": "Punch",
       "origin": "direct RSS",
       "recency": "recent"
     },
@@ -202,16 +791,6 @@
       "recency": "recent"
     },
     {
-      "title": "Christmas stampede: ‘I was told crowd came uninvited’ – Cross River CP",
-      "url": "https://www.vanguardngr.com/2026/12/christmas-stampede-i-was-told-crowd-came-uninvited-cross-river-cp/",
-      "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T14:37:14+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
       "title": "Youths, tech professionals rally in Jigawa for Tinubu, Namadi’s reelection",
       "url": "https://www.premiumtimesng.com/promoted/934755-youths-tech-professionals-rally-in-jigawa-for-tinubu-namadis-reelection.html",
       "category": "Nigeria",
@@ -232,63 +811,13 @@
       "recency": "recent"
     },
     {
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T14:29:32+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "China launches remote-sensing satellites",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T14:28:11+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Energy Reforms: Jigawa signs ₦1 billion CNG deal, inaugurates electricity commission",
-      "url": "https://www.premiumtimesng.com/promoted/934746-energy-reforms-jigawa-signs-%e2%82%a61-billion-cng-deal-inaugurates-electricity-commission.html",
+      "title": "Bauchi Sharia Court Orders Marriage Of 16-Year-Old Christian Girl To Muslim Man, Lawyer Condemns Ruling - Sahara Reporters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMDJTWDN6eS1zN1BXVTN0M25sQjlkeXJYek5rX1dHNlJheUxFa2NjN21acG9qNG1La2xHYkRJN2hQVUdHRkR5LTJ3THUzYTJGaG0xRWhickRqY3NXb3B2YmI4UWN6LUxJb29ERkpsS1htNm5aYnNYOWlydXFqczRhY3dTQmd3aWRCLVNfcEVVMWVOaFp4OVExSlc5THMwZ0M3ay0yaThFcm1YcEdhanVsczdTeVVsR1hhcGdZ?oc=5",
       "category": "Nigeria",
-      "source": "Premium Times",
-      "published_at": "2026-12-25T14:26:56+00:00",
-      "publisher": "Premium Times",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "MOVIE REVIEW: With ‘The Four’, Funke Akindele ventures beyond familiar storytelling",
-      "url": "https://www.premiumtimesng.com/entertainment/nollywood/934744-movie-review-with-the-four-funke-akindele-ventures-beyond-familiar-storytelling.html",
-      "category": "Nigeria",
-      "source": "Premium Times",
-      "published_at": "2026-12-25T14:22:33+00:00",
-      "publisher": "Premium Times",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "2027: Sanwo-Olu urges peaceful elections, pledges to finish projects",
-      "url": "https://punchng.com/2027-sanwo-olu-urges-peaceful-elections-pledges-to-finish-projects/?utm_source=rss.punchng.com&utm_medium=web",
-      "category": "Nigeria",
-      "source": "Punch",
-      "published_at": "2026-12-25T14:21:10+00:00",
-      "publisher": "Punch",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "4 legal routes Nigerians can use to relocate to Canada",
-      "url": "https://www.vanguardngr.com/2026/12/4-legal-routes-nigerians-can-use-to-relocate-to-canada/",
-      "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T14:21:03+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
+      "source": "Sahara Reporters",
+      "published_at": "2026-12-25T14:25:07+00:00",
+      "origin": "Google News site search",
+      "publisher": "Sahara Reporters",
       "recency": "recent"
     },
     {
@@ -302,46 +831,6 @@
       "recency": "recent"
     },
     {
-      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T14:15:09+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "City Boy Movement Denies Involvement In Deadly Stampede In Cross River",
-      "url": "https://www.channelstv.com/2026/12/25/city-boy-movement-denies-involvement-in-deadly-stampede-in-cross-river/",
-      "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T14:14:34+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "4 churches that don’t celebrate Christmas and why",
-      "url": "https://www.vanguardngr.com/2026/12/4-churches-that-dont-celebrate-christmas-and-why/",
-      "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T14:14:24+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Egbin Power donates furniture to Lagos school, supplies to orphanages",
-      "url": "https://punchng.com/egbin-power-donates-furniture-to-lagos-school-supplies-to-orphanages/?utm_source=rss.punchng.com&utm_medium=web",
-      "category": "Nigeria",
-      "source": "Punch",
-      "published_at": "2026-12-25T14:14:24+00:00",
-      "publisher": "Punch",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
       "title": "It’s time to rebrand Nigeria’s REA from “Rural” to “Renewable” electrification",
       "url": "https://nairametrics.com/2026/12/25/its-time-to-rebrand-nigerias-rea-from-rural-to-renewable-electrification/",
       "category": "Nigeria",
@@ -352,53 +841,13 @@
       "recency": "recent"
     },
     {
-      "title": "2027: Cleric urges Nigerians to vote wisely, shun tribal, religious sentiments",
-      "url": "https://punchng.com/2027-cleric-urges-nigerians-to-vote-wisely-shun-tribal-religious-sentiments/?utm_source=rss.punchng.com&utm_medium=web",
+      "title": "Coach who 'disrespected' Lookman wants to save him from Atletico Madrid lull - Pulse Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmZ6dkNoMHF5ZFZvMXpuUUlJVlNvb0hVZThXdEI4akFlVDhseU9MeEtTM1dld2xEM01BN2VmZ3lwTHNaaU5GSGtpV0hVRmVpZEkzek1EdnZibVNaY1VscUxGT09NMFRGbUFnZEFqeHBFeER5b1ppUXdNREpfWkptaURhOV9VcWVQVERIaFkxSjNGWVpaZ1E?oc=5",
       "category": "Nigeria",
-      "source": "Punch",
-      "published_at": "2026-12-25T14:11:09+00:00",
-      "publisher": "Punch",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Gombe AGILE Disburses N2.13bn Scholarships To 34,000 Girls - LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZERncFF2dDlmTDVwd3R2NnpqTGZlZjJIMnRxMzJqOHJhR2l5VmRRekt0Uk9fZ0FuZFJuQTJwMWxpQkxsYW1DeTdVUm1SOU9XbHU2dDc1Sks3QUg2S0dkX09kc2xzQ1RKbzNhT1VyUWhySER3NE1ZUF94Z2RuamU2akZxdEllcnc?oc=5",
-      "category": "Nigeria",
-      "source": "Leadership",
-      "published_at": "2026-12-25T14:07:27+00:00",
+      "source": "Pulse Nigeria",
+      "published_at": "2026-12-25T14:01:32+00:00",
       "origin": "Google News site search",
-      "publisher": "Leadership",
-      "recency": "recent"
-    },
-    {
-      "title": "NANS threatens protest during Tinubu’s Imo visit over prolonged IMSU strike - TheCable",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDVibXBEZzRiNnZjR3VlNDlIcDlLR2hyMWthYjZzUVA1cXlhTkVsUGE5cTJZWG5qbFRvd1o2Nm5fdlNyRW1ULXVhWGt2MExUb1B5ODFrcU9ERUlZelQ3T2tpa0oya0tZbnVuMzNyVmU4SW13c0t5d2czNVVpRThUYjdjcS1XbkZUb191RFV2Mms1bmZVQjM2TV9FOUxhSWdQ?oc=5",
-      "category": "Nigeria",
-      "source": "TheCable",
-      "published_at": "2026-12-25T14:06:18+00:00",
-      "origin": "Google News site search",
-      "publisher": "TheCable",
-      "recency": "recent"
-    },
-    {
-      "title": "\"Atiku da sauran yan takarar ADC za su shiga babban zaben 2027,\" David Mark - Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjNQZUtnU1VTMmhoQk81eFpub0hRUmV1MkNTUVJVU1dJQzRSbXlSNzlpeV9TUWNLNmppYzVKMGlFbTNwOVRHaU5mV3ZyRmUyNGhEUDRrdTc2LTloV0RpRHJ4REhvRnVnOHZ1c2FySzZJU2ZsR3lwdThLWGRWRU5FRkVubk5zQXVPT1liRWc0ZURKeV9MYk5UOUtENFhRRnZ6Nmo3LWJWUEp0c21Q?oc=5",
-      "category": "Nigeria",
-      "source": "Legit.ng",
-      "published_at": "2026-12-25T14:03:27+00:00",
-      "origin": "Google News site search",
-      "publisher": "Legit.ng",
-      "recency": "recent"
-    },
-    {
-      "title": "19 Killed, Several Injured As Cross River Suffers Christmas Day Stampede",
-      "url": "https://www.channelstv.com/2026/12/25/19-killed-several-injured-as-cross-river-suffers-christmas-day-stampede/",
-      "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T14:01:24+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
+      "publisher": "Pulse Nigeria",
       "recency": "recent"
     },
     {
@@ -412,13 +861,13 @@
       "recency": "recent"
     },
     {
-      "title": "Christmas: Peter Obi visits Yelewata community in Benue, offers support",
-      "url": "https://www.vanguardngr.com/2026/12/christmas-peter-obi-visits-yelewata-community-in-benue-offers-support/",
+      "title": "Musa Excited To Join Nepalese Club Birgunj All Stars - Complete Sports",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVW5MVVNjM3FmRThyTmRHdDNmeTVaNW56OG1fMnJ6S3p1ek0xLWRjYVVaeDZxUEpqcG9WaEFveUVMaVNwREdscHE0UzdfMEJDWUpZUnczUE8xdDZIMXlGVlZzc0c4ZDdBTVJNOVRxYWlsaWN4aWxrNmRxNVZWdDlUeHZGN3B0Zzc5aWZvRA?oc=5",
       "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T14:00:23+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
+      "source": "Complete Sports",
+      "published_at": "2026-12-25T13:57:59+00:00",
+      "origin": "Google News site search",
+      "publisher": "Complete Sports",
       "recency": "recent"
     },
     {
@@ -429,6 +878,16 @@
       "published_at": "2026-12-25T13:56:50+00:00",
       "origin": "Google News site search",
       "publisher": "NTA",
+      "recency": "recent"
+    },
+    {
+      "title": "Christmas: Tinubu Committed To Economic Prosperity, Security – Shettima - LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0lhQ1poZXB0S2twdWxmQUNxR09wdjhTaERDOXFMNFNPNWFqR1BFMlgxeFotbktXNHM4aGpWVlBuMTVpcEIzYVVJQzk4d1ItSmR0WTA5dDhLa1VGOHU2TURyNUdyOXRjRU1pQU8zaVFkalZFNDg4ck10U3Z3c2xrUkNsSlg0bVJMSUNIVWVjQ1NEeU9Y?oc=5",
+      "category": "Nigeria",
+      "source": "Leadership",
+      "published_at": "2026-12-25T13:52:55+00:00",
+      "origin": "Google News site search",
+      "publisher": "Leadership",
       "recency": "recent"
     },
     {
@@ -452,83 +911,23 @@
       "recency": "recent"
     },
     {
-      "title": "Ex-Super Eagles star Aluko makes history as first Nigerian to manage EPL team",
-      "url": "https://www.vanguardngr.com/2026/12/ex-super-eagles-star-aluko-makes-history-as-first-nigerian-to-manage-epl-team/",
+      "title": "Cleric urges Nigerians to vote wisely, predicts greater future for country - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcTBFV3ctSmc5cWtNMDVjTEtUeHNPUzJZQVhyZlMzck1SLXRGajhFZUk0XzRSdXIzdVlWeGFpMi1HbHFfcnhBeFRpY0Q2LUNFeE5aRTNlUUhiV043NVN5SnhnZTFKUUR0ZkVnZ1laSnlPRGduM3UtdjNQNVpVcm96bWp5azRnV0ZHckV0WGxXaVZERVpUS19yMy1lNE0xOWJzOUdhYktn?oc=5",
       "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T13:37:39+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "category": "International",
-      "source": "BBC News",
-      "published_at": "2026-12-25T13:26:26+00:00",
-      "publisher": "BBC News",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "NSCDC arrests 23 suspects over illegal mining in Ondo",
-      "url": "https://www.vanguardngr.com/2026/12/nscdc-arrests-23-suspects-over-illegal-mining-in-ondo/",
-      "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T13:23:57+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T13:23:27+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event",
-      "url": "https://www.premiumtimesng.com/regional/south-south-regional/934737-christmas-day-tragedy-19-dead-12-injured-in-stampede-at-rice-distribution-event.html",
-      "category": "Nigeria",
-      "source": "Premium Times",
-      "published_at": "2026-12-25T13:18:51+00:00",
-      "publisher": "Premium Times",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "2027: APC Reschedules North-East Town Hall, Mobilisation Rally - THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDdmS0UtY1pmb1VOc3JzWFVFakRYVmVSX0FuSG9BR0FuOWdfYkJURDVPbE5NdElOZFM4dHdMLTJUaF9USEZXS1lweFlkbHFOa004U1FMeGxzQUttZVBrT3BURXdoM1k1bnVvLVhySnoybUstUEd2dThfU3liVm83S3lqVE9Tc1RfWnNjZFZaeFlabTNKTVBVWkVQb3hKU2NnMHc?oc=5",
-      "category": "Nigeria",
-      "source": "THISDAY",
-      "published_at": "2026-12-25T13:14:17+00:00",
+      "source": "The Guardian Nigeria",
+      "published_at": "2026-12-25T13:35:09+00:00",
       "origin": "Google News site search",
-      "publisher": "THISDAY",
+      "publisher": "The Guardian Nigeria",
       "recency": "recent"
     },
     {
-      "title": "Salah keeps Christmas tradition alive with family photo",
-      "url": "https://www.vanguardngr.com/2026/12/salah-keeps-christmas-tradition-alive-with-family-photo/",
+      "title": "2027: Tinubu has allayed our concerns over Muslim-Muslim ticket – Gombe Christians - Daily Trust",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ21PRFl1R1RyZkJya08wTE1MbDNlZ0RyZWh2YmJyZlhJVU5MR3Z5Y0tsZXRSeVUyLVVheWFjbnJjeGlfd2V2M1Qxc25aQ1l2a1RYRXJmY055RWdjaFZobklBcHhod3hUS3JrVElhUGo5OTBLUWl6SURtOHpPVVhhUUFFRnBra0ZDYjliY2pEVXlVVDBYQV9XUDNlRG5nd01nUlczU0xR?oc=5",
       "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T13:07:20+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "\"Ya kamata yan Najeriya sun canza baki daya yan Majalis tarayya,\" Sanata Maidoki - Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQV9xWWl6YzBOZXBjeE1kNGVhR3dwM1RvN002ZGFfVW1MVU9xSFN5SThOckJXX1pSdWh5dVd4bElINWdVNFhVaXpvazNCS2tHbGpMWTdxOHl3bmRBemF3SGZXR0VndGlRWHhvZ0dsZ1R5RWlNNnl6cGtwOFM1ZXVnXzVGb0xlSVlWTnB3VEVtQnBqUHdVcUYwLWx4dkpoeHlVaHItQw?oc=5",
-      "category": "Nigeria",
-      "source": "Legit.ng",
-      "published_at": "2026-12-25T13:07:15+00:00",
+      "source": "Daily Trust",
+      "published_at": "2026-12-25T13:30:51+00:00",
       "origin": "Google News site search",
-      "publisher": "Legit.ng",
+      "publisher": "Daily Trust",
       "recency": "recent"
     },
     {
@@ -562,46 +961,6 @@
       "recency": "recent"
     },
     {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "category": "International",
-      "source": "BBC News",
-      "published_at": "2026-12-25T13:03:48+00:00",
-      "publisher": "BBC News",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "2026 Recap: From Peller to Matawalle’s 10 children, 37 other weddings that made headlines",
-      "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/934735-2026-recap-from-peller-to-matawalles-10-children-37-other-weddings-that-made-headlines.html",
-      "category": "Nigeria",
-      "source": "Premium Times",
-      "published_at": "2026-12-25T12:58:23+00:00",
-      "publisher": "Premium Times",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Police arraign three over ‘defamatory’ posts against Tony Elumelu, wife - TheCable",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWx4Qk1xYUJVc0JpeFIyLUxuYm5LMkk5RXU5X1p6VU5vWkdhTnhSQ3RCSmFMRjJWQlRsbEcxbV9sMU43ZUc0OUZjSFdLOUljUFRhV1VVMmFTaXFIMDU0VGdmQURDVmJtZ2c2WDhnSGJUSEh3cTl4ZkdQci1nZ2VuenpsdGhOeUQ5NVhRVmQyd3lXQl9fX2ZaQg?oc=5",
-      "category": "Nigeria",
-      "source": "TheCable",
-      "published_at": "2026-12-25T12:56:00+00:00",
-      "origin": "Google News site search",
-      "publisher": "TheCable",
-      "recency": "recent"
-    },
-    {
-      "title": "Atiku hails Makinde’s ‘rare’ leadership as Oyo governor marks 59th birthday",
-      "url": "https://www.vanguardngr.com/2026/12/atiku-hails-makindes-rare-leadership-as-oyo-governor-marks-59th-birthday/",
-      "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T12:45:50+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
       "title": "19 Dead, 12 Injured In Christmas Rice Distribution Stampede In Calabar - LEADERSHIP Newspapers",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWk1UMXJGVkNPamExSHN4alFpMnVMMnR5aTVLN2w4U2ZaN3lYdWZwRFoyUHlBVHBaaEFpZHdQZHpJZVBXeDZCUEdwX0NFQXpOVW5uV2dkWUN4WE9KSDNKcDZiUkJCN1VIMGU5djdYaFU4UkFGd1ZQQnhhZkZvbGtsVmVGdTBUdWd4RXFjbS1tSTdpY1J1VWpUbUhoWUR0NklLdkE?oc=5",
       "category": "Nigeria",
@@ -612,53 +971,23 @@
       "recency": "recent"
     },
     {
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T12:38:55+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "2027: Reject violence, ethnic, religious division, Peter Obi urges Nigerians",
-      "url": "https://www.premiumtimesng.com/news/top-news/934733-2027-reject-violence-ethnic-religious-division-peter-obi-urges-nigerians.html",
+      "title": "Laetitia Mugerwa: There Is Something About Christmas in Uganda That Money Cannot Buy - BellaNaija",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3hUQWhTSU85ZkVyM2t6eUNBNW5fUXN5dnFHUXQ0V2lJYnVUdkxPN1hYeWFQZ3VLMDVPeDE4aE9pdUlOZHc5a3NYNUo3a3FpdHhMaF9DeUFFeS0wSHhBaFp5Mll4bjBRMWg4UU81UzhROTBRVUgtOHRGZlhra2xuemJGR0FlOEEyelVud29fM0tJR05iWHhTNklGS0MwLUdGR2xUaGFrcE5DZ051bWtab3hzOTRKdTdCUDlr?oc=5",
       "category": "Nigeria",
-      "source": "Premium Times",
-      "published_at": "2026-12-25T12:37:44+00:00",
-      "publisher": "Premium Times",
-      "origin": "direct RSS",
+      "source": "BellaNaija",
+      "published_at": "2026-12-25T12:30:27+00:00",
+      "origin": "Google News site search",
+      "publisher": "BellaNaija",
       "recency": "recent"
     },
     {
-      "title": "Christmas: ‘Islam honours Jesus, Mary,’ NSCIA preaches tolerance",
-      "url": "https://www.vanguardngr.com/2026/12/christmas-islam-honours-jesus-mary-nscia-preaches-tolerance/",
+      "title": "Ex-Eagles forward Aluko to become first African to manage an EPL team - TheCable",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3B1b2JGQWpPWEVfa2lyakFfMG94ZldxN1VVcERYTkgzQm95YVpmbER5VDhBb2xuWmRVVkpUQWltVmI1Q29CTy1vTDBHMVlFbUhCVVV0Tk9sMS1QRnNIOFU5NE1fcGMxODJWSFpDMHJPVk5CeFdzeTBPTEk3RWNvYkFza2M4ZUFtQjFJY0o3QmJXeXFOXzYtOFNR?oc=5",
       "category": "Nigeria",
-      "source": "Vanguard",
-      "published_at": "2026-12-25T12:27:21+00:00",
-      "publisher": "Vanguard",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T12:20:19+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Christmas: Jonathan, Fayemi urge Nigerians to embrace love, unity",
-      "url": "https://www.premiumtimesng.com/news/top-news/934729-christmas-jonathan-fayemi-urge-nigerians-to-embrace-love-unity.html",
-      "category": "Nigeria",
-      "source": "Premium Times",
-      "published_at": "2026-12-25T12:16:03+00:00",
-      "publisher": "Premium Times",
-      "origin": "direct RSS",
+      "source": "TheCable",
+      "published_at": "2026-12-25T12:17:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "TheCable",
       "recency": "recent"
     },
     {
@@ -672,46 +1001,6 @@
       "recency": "recent"
     },
     {
-      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-      "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T12:05:58+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T12:05:27+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Barkin Ladi: I Wish All IDPs Could Celebrate Christmas Back Home — Gov Mutfwang",
-      "url": "https://www.channelstv.com/2026/12/25/barkin-ladi-i-wish-all-idps-could-celebrate-christmas-back-home-gov-mutfwang/",
-      "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T11:56:36+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "UK’s Queen Camilla To Miss Christmas Service Over Flu",
-      "url": "https://www.channelstv.com/2026/12/25/uks-queen-camilla-to-miss-christmas-service-over-flu/",
-      "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T11:56:07+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
       "title": "Nigerian business confidence rises to 11.6 in December on stronger 2027 outlook – CBN",
       "url": "https://nairametrics.com/2026/12/25/nigerian-business-confidence-rises-to-11-6-in-december-on-stronger-2027-outlook-cbn/",
       "category": "Nigeria",
@@ -722,13 +1011,13 @@
       "recency": "recent"
     },
     {
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "category": "International",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-25T11:32:57+00:00",
-      "publisher": "Al Jazeera",
-      "origin": "direct RSS",
+      "title": "EXCLUSIVE: Documents Show Ogun APC Gov Candidate Yayi Authorised Developer To Handle US Property Deal, Sources Allege 16 Proxy Companies - Sahara Reporters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYlhrc29fd3E5NE5iSHJRYm1pcVcwSURYaGR4Uk1YWkU2b05IV0hNMnRNZmVZcEdEWG8xTTFIOFlZZG9mU0ZvMU1zVE1MaTNaQUdFbWF2NWl6Z1NPRWxheGVFeXgtQVZYMW9IeHN4bHM1dXExODRlVmZQZnN0RzBydkJtMm9CdzlwUEFtYkgzVmlxZzVSSnRjbGYyajVkREdxMTRUaFFRODVNbnB5Q0tNel9qTnB2Z2N3ZXllN1REWQ?oc=5",
+      "category": "Nigeria",
+      "source": "Sahara Reporters",
+      "published_at": "2026-12-25T11:35:06+00:00",
+      "origin": "Google News site search",
+      "publisher": "Sahara Reporters",
       "recency": "recent"
     },
     {
@@ -742,53 +1031,23 @@
       "recency": "recent"
     },
     {
-      "title": "Bangladesh Residents Fear New Violence As Hasina Plans Return",
-      "url": "https://www.channelstv.com/2026/12/25/bangladesh-residents-fear-new-violence-as-hasina-plans-return/",
+      "title": "Aribo Trains With League One Club Ahead January Transfer - Complete Sports",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2NxM0pMbEF6M09fR3dYMkY4WDFMaUV0SV9FVDBwOGJRU2dkeDRMY2Z0aHpPdnFlYWtUUDJrSFZFYTN4OUw0VjNNcHB4ZllDWU8wcl9QQ2JYOE1GMXJaWWlycjNJbVdzT0RndldvS0VJQmRKMzAyTFpTN2w4VDMxdnUyX3I4Wnk2U21waHg3YTRKUQ?oc=5",
       "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T11:14:12+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Christmas: Govs Call For Peace, Unity, Religious Tolerance Across Nigeria",
-      "url": "https://www.channelstv.com/2026/12/25/christmas-govs-call-for-peace-unity-religious-tolerance-across-nigeria/",
-      "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T11:13:32+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Christmas: Wike Urges Abuja Residents To Embrace Peace, Unity - LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3ZqZXQxY1hwemZYcHJHVnBMVEVrdnk4b2Q0U0FIblpKVmVuZlVqNlRkWWtRM3hyOW1BV01JNE5yTFhRZmE1Q0sxUzU2RmFmZVpad2VpOU5mc2xBUXZmUTlCZ2JxTDFzRGJWT2xJd1c0V3BMSGM0Vk93OFZCY2RMMXNycFRkZ3lma1E?oc=5",
-      "category": "Nigeria",
-      "source": "Leadership",
-      "published_at": "2026-12-25T10:47:08+00:00",
+      "source": "Complete Sports",
+      "published_at": "2026-12-25T11:12:47+00:00",
       "origin": "Google News site search",
-      "publisher": "Leadership",
+      "publisher": "Complete Sports",
       "recency": "recent"
     },
     {
-      "title": "El Nino-Linked Drought Robbing Mozambican Farmers Of Livelihoods",
-      "url": "https://www.channelstv.com/2026/12/25/el-nino-linked-drought-robbing-mozambican-farmers-of-livelihoods/",
+      "title": "Aliyu knocks opposition, says Tinubu not Anti-North - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRE5TZjFnSVh2cDYtWkZyZ183YUp0bzVYYUxSZXU1STNKLTFJalJHVUtQYnJqa2ZRQnVMa0k3eUZ1WHNJbXVUMFRZUkRadjByNGNoVVRobWFEUGhYSDV5aDNkb0VUS1luQnVWTlduRnVrSWcxNmpjbUpxTEc3M0d4UEJUVEhfMjg?oc=5",
       "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T10:47:02+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Japan Says Data Of 300,000 People Exposed After Cyberattack",
-      "url": "https://www.channelstv.com/2026/12/25/japan-says-data-of-300000-people-exposed-after-cyberattack/",
-      "category": "Nigeria",
-      "source": "Channels Television",
-      "published_at": "2026-12-25T10:36:56+00:00",
-      "publisher": "Channels Television",
-      "origin": "direct RSS",
+      "source": "The Guardian Nigeria",
+      "published_at": "2026-12-25T10:52:15+00:00",
+      "origin": "Google News site search",
+      "publisher": "The Guardian Nigeria",
       "recency": "recent"
     },
     {
@@ -802,16 +1061,6 @@
       "recency": "recent"
     },
     {
-      "title": "\"Su za mu zaɓa,\" Kiristocin Gombe sun goyi bayan Gwamna da Tinubu a 2027 - Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUlJNRTdFU3NVVEVRS2xkczVGLTVFU29WTFZZXzRISVFsWC1uYkNfamUycE9IWG1Mem42R3hSTTJSRFM4VmdqQnM5WVBfOVlvUnZNMEdxSm1UZjdBZlhqakRMOGR5VkN4bGY3eFJxUjN1ZHV5SVBiU1pYaWVPd2N6YXdNV2s4NXRsRG8tZjJzQVRVY2czeHdTeXcyXzh5dlo1MjBrb1FOWVRBRVVDTEdyWHBFRFlvdw?oc=5",
-      "category": "Nigeria",
-      "source": "Legit.ng",
-      "published_at": "2026-12-25T10:22:46+00:00",
-      "origin": "Google News site search",
-      "publisher": "Legit.ng",
-      "recency": "recent"
-    },
-    {
       "title": "NGX flags 10 companies over free-float deficiencies, UPDC and Multi-Trex lowest",
       "url": "https://nairametrics.com/2026/12/25/ngx-flags-10-companies-over-free-float-deficiencies-updc-and-multi-trex-lowest/",
       "category": "Nigeria",
@@ -822,6 +1071,16 @@
       "recency": "recent"
     },
     {
+      "title": "Akinadewo Urges Love, Unity At Christmas - THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVDhIU3RVS0MwdllFMkdCOHY2TVpSX29fSlRoWUpYTXRDS0gwMmVxcHlFZUIzY3laLUFJUVNSeWVONHNfUVVPU1hpUk5jb1BfdUFvaC15bFhYanFzUmpIakp3Qy1TRV9hR2s5dFlKNUNSaFZLYnRveTE4em5RamVVbVpjY3VCdw?oc=5",
+      "category": "Nigeria",
+      "source": "THISDAY",
+      "published_at": "2026-12-25T09:58:40+00:00",
+      "origin": "Google News site search",
+      "publisher": "THISDAY",
+      "recency": "recent"
+    },
+    {
       "title": "A feel of something different: Inside Fluidé Homes’ exclusive collection launch - Pulse Nigeria",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbTFwMnNVSWJWSVRwbW1RX0NVbGxSeGtxY1RGZE5vakQtMGFqamRUUXAyYUNiMTZMWlcxUWxnUVFWY29IbjRPWGZVbXZJX1JfaXlKS3FfQjRSaGVqRHpaeGxRLU1pclFTNG1tbFRfTkgzcXBuRHZHbExiYlB0cXFmb0llZlVvbVMxUjdmd1JMOHBjN3A1UDJERy0zVHIzWlZVV3ZRTVRIYmZaU09POEc5UGJ2WGtLMWk3bUNfWkdmLVNYQQ?oc=5",
       "category": "Nigeria",
@@ -829,6 +1088,26 @@
       "published_at": "2026-12-25T09:56:28+00:00",
       "origin": "Google News site search",
       "publisher": "Pulse Nigeria",
+      "recency": "recent"
+    },
+    {
+      "title": "Ahmed Musa: Super Eagles legend dumps Kano Pillars for shock Nepal move - Pulse Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUt4Y3hJeF9manFCYkJLS3V4djI4UUFfeEFKU0MzMlJaWXdMZmNvc09VeHNMcWh1OWI4ZXBEMkMwUmlyakVUN0p0VGhOdFV2a3otZ3pQTGRPSW42NmJteXdHalJOOFM2a0JubHBaMVlyRUpOenBGTGV5YUZhTERaSTZtaDJ1QW9FZklGQVNoUXNaR1JTTHc?oc=5",
+      "category": "Nigeria",
+      "source": "Pulse Nigeria",
+      "published_at": "2026-12-25T09:29:37+00:00",
+      "origin": "Google News site search",
+      "publisher": "Pulse Nigeria",
+      "recency": "recent"
+    },
+    {
+      "title": "Ahmed Musa joins newly established Nepalese club Birgunj All Stars - TheCable",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2trdVRYcGF4TC1pSDFGQTRTNUd5TENyZnlHYVNmLXd1U0JmdDBjLXp1Z2FNcmtxYl9iS3V1dDNsTzB0U2FnX1oxMmlRaGlFNTZBelFEcnh0dGZzWG84Njh5OXFOWVlHdDRad1hJNnc2SXpzc3psR2dVX20zZ2k2ZHpIaWhhMVN1Nm5Sa2FpeWhDQkU4aEE?oc=5",
+      "category": "Nigeria",
+      "source": "TheCable",
+      "published_at": "2026-12-25T09:07:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "TheCable",
       "recency": "recent"
     },
     {
@@ -852,16 +1131,6 @@
       "recency": "recent"
     },
     {
-      "title": "Foundation launches ‘ballot, not blood’ campaign for peaceful 2027 elections - TheCable",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0xjaUdVVUl2dVRXODFKbzY1aVNxRTdYTkZ4b3ljOFNPNDZEMkNhMld2VktDdFhaQ0ZXQzFya0JvUEtieEhaX251d1VONjdKS2drN2UwNEJGRURpMktmM0JfX1lqZkFfR2Y2T0NLTjlCMl91dUV5R0x2czBPM3NyWC0xWlhvNVlTYmxZR0ItQUVCTGR5Rkw0YzVtaDE3NjA?oc=5",
-      "category": "Nigeria",
-      "source": "TheCable",
-      "published_at": "2026-12-25T08:31:00+00:00",
-      "origin": "Google News site search",
-      "publisher": "TheCable",
-      "recency": "recent"
-    },
-    {
       "title": "Sone Aluko Set to Make Premier League History as First Nigerian Head Coach on Boxing Day - Pulse Nigeria",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0xocHRjN1BUMy1rX2YyWFdQQmpaX2NLcmNMQnktVHNEZ09GcVdJVFZoazZnaWltQ2NuYTNxVUtwTHBhN0RUZ05EY01BbnBuSnRSakFaMGk5alpTTU9wZkZqcGtBQWI0amF3UEVuSGFuNEZLWkF6dzA5Rk85TFdmYy05blQtRUJIT0NTYXNZM1pmV3czY0pUWmJFWXhaMTg?oc=5",
       "category": "Nigeria",
@@ -869,16 +1138,6 @@
       "published_at": "2026-12-25T08:26:28+00:00",
       "origin": "Google News site search",
       "publisher": "Pulse Nigeria",
-      "recency": "recent"
-    },
-    {
-      "title": "Kano Police Arrest Five Armed Robbery Suspects, Recover Guns, N1.9m - LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUl9CRFdVWExoR0RpRlJ6Z2Fpcy1RN05jOUR5bkVPa0VCNmJGT0JkZzdYRTNzVWFRWGhsOTlYNUkwZ1l6dHhlT3d0emRkbkxEcFNPQ3pxRm0xWjVzeWNIMVloYnVJcjZwV0tZSVItRng4b2oyR1VsZ2RBMTFmNTdGejU0aWpfRXpfazVIQThPU3hEZw?oc=5",
-      "category": "Nigeria",
-      "source": "Leadership",
-      "published_at": "2026-12-25T08:22:31+00:00",
-      "origin": "Google News site search",
-      "publisher": "Leadership",
       "recency": "recent"
     },
     {
@@ -902,6 +1161,16 @@
       "recency": "recent"
     },
     {
+      "title": "Namijin da aka yi wa dashen nono bisa kuskure ya rika sanya rigar mama - Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGxHRllyU2d2ZklqSkhmVXJjNlVVUzRqZHVHSFhhR2hkZVhZUEx1MHBoT0pYTWxCYlJRRzhDVF93LUpUX0wzUjlJc3p5NUVlQjI3U0NjQWV2TURFcVBrNlprcDJuZk93OW5NRE9ac01QdXdtY054bW44LTQ3MG5OU0RxYW9yWHpFRDltWkU0VjV5OHZZbHc?oc=5",
+      "category": "Nigeria",
+      "source": "Legit.ng",
+      "published_at": "2026-12-25T07:34:08+00:00",
+      "origin": "Google News site search",
+      "publisher": "Legit.ng",
+      "recency": "recent"
+    },
+    {
       "title": "Arsenal handed huge advantage over Man City, Liverpool ahead of busy Christmas schedule - Pulse Nigeria",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHBsTUhTbktkNDJqMWltOXZ2MjVmYWd0bFlnTjAycHlIekhuc19JRVhsa2hNdjVYd01YdGY5aUNVMkpZNDZaaEZBai1ac3ZSSlVzZXNwZTNkUDZQcUttclk3cllyMXdvOXdGVGFGUGxFSThnVWRvV1ByQ29POFdwd0JKcWVfNTFvZVBnVVBXOGZIU2JuYV9kOWxTT1dRUk5DVWMwXy1MNWVIQQ?oc=5",
       "category": "Nigeria",
@@ -912,13 +1181,13 @@
       "recency": "recent"
     },
     {
-      "title": "Tax what is making Nigerians sick - TheCable",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MeGhwbEZPbnhZUlFGbkIxQ2pyZm5obEFiR1NmZjg4ME9PWkJTUUZzYlV0VEw1NUVqWmdMVDNPWDVzSWJQNkhveHpSTmhiWTh6OGZzU1V4UUJvdFFsZmdTejBnUl9zbllSOFE?oc=5",
+      "title": "Cash scarcity: Abuja POS operators turn to markets, filling stations - Daily Trust",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3R1RFNxTk1ZajRjTFBCbDMxSTZfMmpHSE9hSl82a0t0RW1qSmdfSGc0M1NsMFFMdkszNWZQRk1nNFcwc3ItWmRLOWs5Mks0UVNBd1RaTUxYWlhGN0w0WUNWSnRZQXRGNzJaNkRfNERfWjFTT2ZVUGpqdWdXQXF3VVl1Vm5Eb2djMThZc0kwYnV4WGdC?oc=5",
       "category": "Nigeria",
-      "source": "TheCable",
-      "published_at": "2026-12-25T07:30:00+00:00",
+      "source": "Daily Trust",
+      "published_at": "2026-12-25T07:15:51+00:00",
       "origin": "Google News site search",
-      "publisher": "TheCable",
+      "publisher": "Daily Trust",
       "recency": "recent"
     },
     {
@@ -927,16 +1196,6 @@
       "category": "Nigeria",
       "source": "Nairametrics",
       "published_at": "2026-12-25T07:00:09+00:00",
-      "publisher": "Nairametrics",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "MAN projects naira at N1,380–N1,420/$ in 2027, warns of slide to N1,600/$",
-      "url": "https://nairametrics.com/2026/12/25/man-projects-naira-at-n1380-n1420-in-2027-warns-of-slide-to-n1600/",
-      "category": "Nigeria",
-      "source": "Nairametrics",
-      "published_at": "2026-12-25T06:54:04+00:00",
       "publisher": "Nairametrics",
       "origin": "direct RSS",
       "recency": "recent"
@@ -962,16 +1221,6 @@
       "recency": "recent"
     },
     {
-      "title": "Again, Bandits Kidnap 6 In Kaduna Community - LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oMml0RGNwUktIRGlNZ0xBVHJudWxodW5iemRwdHBYMGZEOHN5VmhmTzdZMVRRX09IN0J4dGczS1YxZ3A2NE1vUUh0Zm9SdW5pQVNYTkZhNjNLcFRSaDV3bzZrTG5OM0s4QUFDd0pjd3lhVkE?oc=5",
-      "category": "Nigeria",
-      "source": "Leadership",
-      "published_at": "2026-12-25T05:48:50+00:00",
-      "origin": "Google News site search",
-      "publisher": "Leadership",
-      "recency": "recent"
-    },
-    {
       "title": "'Yan Kwankwasiyya sun mamaye kotu bayan hana NDC shiga takara a Kano - Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVEdUeVVCTWJiVTh5d2Y4UTlvbXNOUkxUVUFHNFdnOW45aXVROURLdE5Ud3AxbnkwRW9Gb2RuWGJsTXZ3V2hZREZsWFBmbWs2S3JQWmkySzNTVld0N2V3bERYcjB1SGVSTkpIS1hxVjZhaWJ1ZzV0dWNyVUhiNmFtaWRiOFlsYjRCWmdNSmtTX3h2MFVzSzdDYWhhT1o1anJxeGc?oc=5",
       "category": "Nigeria",
@@ -989,16 +1238,6 @@
       "published_at": "2026-12-25T04:58:02+00:00",
       "origin": "Google News site search",
       "publisher": "Legit.ng",
-      "recency": "recent"
-    },
-    {
-      "title": "Opposition threatens mass protests - Daily Trust",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qdHdKdXNPaVFKM1hvWTZUU3FHS0JJT1ZsN3c0ODZRd0NQZzdzdGVlSmZTTzdiYzk1MWVnSUxVNEtaNERUN0RTSEVzQUpWdFhOYnhOWU1WbG85TE9Nc0FwS0pwb202SVJsNlE?oc=5",
-      "category": "Nigeria",
-      "source": "Daily Trust",
-      "published_at": "2026-12-25T04:56:05+00:00",
-      "origin": "Google News site search",
-      "publisher": "Daily Trust",
       "recency": "recent"
     },
     {
@@ -1029,16 +1268,6 @@
       "published_at": "2026-12-25T04:15:50+00:00",
       "origin": "Google News site search",
       "publisher": "Daily Trust",
-      "recency": "recent"
-    },
-    {
-      "title": "Niger, Mali, Burkina Faso Adopt Framework for Talks to Rejoin ECOWAS - THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMk9CZlpONm9sVERwbXRYSVlUUmVFdmVhNVdDV0FJSEl4VVRzdVI5ZkVYdU96RFJNcjFhUGNrMXZjMmJkOTZSQmt5NXFudzZ4UHpvS3R1TTlnN21yZ2VjQWRCOGhWYWVqZnMwdzdqZV9XSUN0eE5GLU1oQmVMR3ByaDdZSUk0MEdjbDZScjZCSjYzQm1WcVRPQmZwQzgzdVlPUUFGZnRQZ052Zw?oc=5",
-      "category": "Nigeria",
-      "source": "THISDAY",
-      "published_at": "2026-12-25T03:17:04+00:00",
-      "origin": "Google News site search",
-      "publisher": "THISDAY",
       "recency": "recent"
     },
     {
@@ -1102,6 +1331,16 @@
       "recency": "recent"
     },
     {
+      "title": "Natasha Akpoti appears before EFCC over cash display at Kogi empowerment programme - TheCable",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXVRYkh2TDE0V1kwamxPQUtaekhNV2dsREhQdmVwaGFlbk9DT2lCOW9aU1VtdUF4aWVsU05yUXU0UHlEZGZoZWpUUlRUR1J1SDg4eTFPRGZ2d3k5WFBxaGJERmc0eG96Q0J3RC04dnBDUDBRVC1BcXg2SnNuS0RVUzdPSHJCVjN3T2RzcHdaaDJQMDdtS1huMXd1TmRsT1JBdGFzWjJwTVNQM3c?oc=5",
+      "category": "Nigeria",
+      "source": "TheCable",
+      "published_at": "2026-12-24T22:46:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "TheCable",
+      "recency": "recent"
+    },
+    {
       "title": "Betty Irabor & Stephanie Busari Brought Nigerian Media Women Together for a Pyjama Party | See Photos - BellaNaija",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalp2cWVnZ0JEaVZUc080Wi1JZU1sSVlES1FXUmU5X0xPbjh4S2dmeFlsR1hUS1RCSnRhTTUyeUNIQW00YXBFOGtGallxdXprNzdSc1dDVUJYMTV4TEE1cGZqbTBLektPZHB5cGp6WVBBWEpQQUxLMXMySmFTbWViNkh3?oc=5",
       "category": "Nigeria",
@@ -1109,16 +1348,6 @@
       "published_at": "2026-12-24T21:51:44+00:00",
       "origin": "Google News site search",
       "publisher": "BellaNaija",
-      "recency": "recent"
-    },
-    {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "category": "International",
-      "source": "BBC News",
-      "published_at": "2026-12-24T20:56:02+00:00",
-      "publisher": "BBC News",
-      "origin": "direct RSS",
       "recency": "recent"
     },
     {
@@ -1161,13 +1390,13 @@
       "recency": "recent"
     },
     {
-      "title": "Kogi East: Ukomu Igala Warns Aspirants Against Poor Leadership - LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczZXZkRHaHFkWGNMZ29WXzJ1X3NQY0g1YmQyZ1R3SXljUThyTUxfM244Y3dKS1lscEFyLVhaZ0cySUpYSm0tZkdtUXBNNnVWZ0xzTFZxeS0tYzZfYzhLYzdYUFAwSTF0NVl0Q3QzbXZSUUxMRlZDcHlUdG9WRlM4QXZhUUc3ZHFqUlk3bg?oc=5",
+      "title": "Abuja’s Kugbo terminal begins 24-hour operations December 27 - Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHVOU2MyTVdab2lBNjFTM1lYV3EyX2x3Y1hZLTdqcHBDZzRGMTkxWm1JTk9BcTUxRG1HODdBMkhBYU5oOHQ1Zkk2cFgxel9XeGtHbHBkT1FKeVN6bjYwRUhfYXA3Vkd3bHJseVgweEtacldqQVoxTVN0REUxZ05tTkd6YU9oZ0NaNkNSUGxuMHJMM0EzUDhielg3eXZaNHl0ejgtSS1iM3paNTdSdzE5MA?oc=5",
       "category": "Nigeria",
-      "source": "Leadership",
-      "published_at": "2026-12-24T19:30:00+00:00",
+      "source": "BusinessDay",
+      "published_at": "2026-12-24T19:47:15+00:00",
       "origin": "Google News site search",
-      "publisher": "Leadership",
+      "publisher": "BusinessDay",
       "recency": "recent"
     },
     {
@@ -1251,13 +1480,23 @@
       "recency": "recent"
     },
     {
-      "title": "Gombe gets new police commissioner - Daily Trust",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iOEE4cERndVZzVzdPNXYxcThweGE5S01IQzU4Y3dQdzFXMTBXeDcwRHJkdDRUa2FuMjlFZl9zWmd6TkZ4UlBCemc5MzJXS3h3MnhJV1FpNmJULVVydDZfQXduTDFNQ1pnSkE?oc=5",
+      "title": "Nigeria poised to miss 2026 projected revenue by nearly half - Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM3Y4UGdHeC1VS01hUnJxRkZzWkwzajV3dFQ4Y3VNQk00OW1MV1NFYzdhYllpNEdmb05sLTJtdGNxVHdHM1RUek9NMVhENW1CeGRiQlBnNWFqSm11ZTFGUlladnZGczl5eUVDelRxYjlTTkpCYmE5am8xMUFzWmRkXzhRUS1UbGNvQ3dFVTF4bnBSLUhyam0wZVp4YUE?oc=5",
       "category": "Nigeria",
-      "source": "Daily Trust",
-      "published_at": "2026-12-24T17:10:59+00:00",
+      "source": "BusinessDay",
+      "published_at": "2026-12-24T17:19:13+00:00",
       "origin": "Google News site search",
-      "publisher": "Daily Trust",
+      "publisher": "BusinessDay",
+      "recency": "recent"
+    },
+    {
+      "title": "DWI tackles Atiku over ‘rig, die’ remarks - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNE1JN3NQYWZKTThhWW95eWs5ZHB1QXRqTFlnZzdiaTNrdzZ4QWltZHhENklsTDJ0NDZMNy1rTlV2TnBqWS1JcE9vNjVFb1BJVG4tNVU4Z25wOHN4VnpzU1Q1OEx6Y3hGd1hXSFYxQmlxUEhWSDhV?oc=5",
+      "category": "Nigeria",
+      "source": "The Guardian Nigeria",
+      "published_at": "2026-12-24T17:14:13+00:00",
+      "origin": "Google News site search",
+      "publisher": "The Guardian Nigeria",
       "recency": "recent"
     },
     {
@@ -1268,6 +1507,16 @@
       "published_at": "2026-12-24T16:58:08+00:00",
       "publisher": "BBC News",
       "origin": "direct RSS",
+      "recency": "recent"
+    },
+    {
+      "title": "2027 elections: Build evidence, not speculation, lawyer tells politicians - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcElrTHFmS2pHTHJzRExCVzVjdkJTQ3A0d0QtOHlwSTFDendYeXBmYUJHUkptTENqQkwtTmNjcmN4aFUzWmxsaWQtY2thSnJaVTBlc25nTU4xamtnc3Y5dlRlZTRNNjBzREpnUDhvZWZZdmZ4SXYxZ0VtR1o0ZTR3eVd4RnQyNEZYS2tENXJKT3dxTE1PRlBWWlVzZlNyemZ3R3c?oc=5",
+      "category": "Nigeria",
+      "source": "The Guardian Nigeria",
+      "published_at": "2026-12-24T16:55:21+00:00",
+      "origin": "Google News site search",
+      "publisher": "The Guardian Nigeria",
       "recency": "recent"
     },
     {
@@ -1291,6 +1540,16 @@
       "recency": "recent"
     },
     {
+      "title": "Transfer News: Richarlison arrival pushes Super Eagles star out of Turkey - Pulse Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUhJZTlsSnlIQTRZWWJyV2hUU0pUX1RKR3N3NzBmVkVRM21nZkdmekdVYjViWm51MExyUkJXNFRCMUhzTk9lYTRGT0xaOWlXN2txUE8wbGFTSTRXRmhCM0hTcUphLUtLazZlb0F5VzRHUDJ3RGhxVU1ycnFneEFVZmQ1am9JZzVjOTcydEYtMXdMMkFqLVUxank4X1UtRnJSRXNzbzhxM0FTVlJEU294M2pCMUtDZDkwS1hj?oc=5",
+      "category": "Nigeria",
+      "source": "Pulse Nigeria",
+      "published_at": "2026-12-24T16:16:55+00:00",
+      "origin": "Google News site search",
+      "publisher": "Pulse Nigeria",
+      "recency": "recent"
+    },
+    {
       "title": "Police grill Sunday Igboho over alleged threats against Makinde - TheCable",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVlk4QnJTb0V2eXpNY2dlVHdLdlVobjdHaWI5LXlUTVY2eFdTOHFoZERYUkRRWUFKcm0xbHNHVnlaUnpPSkhYQUtsYjVpTzhlQ3NHVXZRQ2o1M3BMaXRFRlVlOWNqendpTi1iazhNcWJ2OENfZ182bnhJWklkVlBvQlUtcmtKTU9Ma2NCdHpCYWlvUQ?oc=5",
       "category": "Nigeria",
@@ -1298,16 +1557,6 @@
       "published_at": "2026-12-24T16:14:00+00:00",
       "origin": "Google News site search",
       "publisher": "TheCable",
-      "recency": "recent"
-    },
-    {
-      "title": "Oluremi ta tallafa wa mata da tsofaffi da masu buƙata ta musamman 500 a Kano - Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzBEdVFaY2dUcG5aSUJBV3NNS29yMHZFQVJtS0NYTDFfM1J6Q1VaM0EtQkVHZjRCSTNyRHZPOXZSQkNtT1NGRkJBc0NNX05LLVdXTmZIT0ZzZjNFemptN2E0Q2Eyd0tSQXVIUUluZmVyZ19makg3cmhXN2hadGozakJYSHo4MnJWbmhBOERDdy1lV2pQNUhPczNYV0tobzdFZi1LS3FCbw?oc=5",
-      "category": "Nigeria",
-      "source": "Legit.ng",
-      "published_at": "2026-12-24T15:54:23+00:00",
-      "origin": "Google News site search",
-      "publisher": "Legit.ng",
       "recency": "recent"
     },
     {
@@ -1331,16 +1580,6 @@
       "recency": "recent"
     },
     {
-      "title": "Cross River Labour Party backs Tinubu, picks Osim for 2027 governorship - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTXJOaHY3dkI5RWR1X2pYbzNjMVFCM2tra0w1TmxfLUIyc0JjTUdaTjNVSVp2WWJaaXFJb2JDZFJFN0VZMkhDMUoxaHc3WWhnNTZpcmlpSVdEQWtxUWFaVEVYeXQ4OUxLb3g4Qy1BMFpLN25HaEFha3Q2NTJqc042X3VFTHY3cU9wZ1dSTW53cWNIQmtuMWRTcXFHalVqZ2tDenc?oc=5",
-      "category": "Nigeria",
-      "source": "The Guardian Nigeria",
-      "published_at": "2026-12-24T15:24:03+00:00",
-      "origin": "Google News site search",
-      "publisher": "The Guardian Nigeria",
-      "recency": "recent"
-    },
-    {
       "title": "Edem Duke: Tinubu’s Reforms Require Time To Deliver Nigerians’ Expectations",
       "url": "https://www.arise.tv/edem-duke-tinubus-reforms-require-time-to-deliver-nigerians-expectations/",
       "category": "Nigeria",
@@ -1348,16 +1587,6 @@
       "published_at": "2026-12-24T15:23:12+00:00",
       "publisher": "ARISE News",
       "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Oluyede distributes palliatives to Ekiti residents, rallies voters for Tinubu’s re-election - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtQcmhRdFo0amdyNjVKQXlwUlVZOFJUanJlLXBnMDVmaC01MjBqZ1Bfam1iOHVlMDNVNXpqcUJMdjg3b01PMmwyRU43MGZidkM3ZXAwQWNEdUlpaUZDcWpiUVRTZ0tDYVZib3pVbHc5dWRnYVpsNXNUYVpJT2RMNHNKblJ6di1tcjV6d2NQMkZlczI0RkQyaTU4ejV0cUFGMjlFZHZ0T0tCeEJ3Q1ZUenZJT3JPVDR3RkNB?oc=5",
-      "category": "Nigeria",
-      "source": "The Guardian Nigeria",
-      "published_at": "2026-12-24T15:17:29+00:00",
-      "origin": "Google News site search",
-      "publisher": "The Guardian Nigeria",
       "recency": "recent"
     },
     {
@@ -1388,26 +1617,6 @@
       "published_at": "2026-12-24T14:34:27+00:00",
       "origin": "Google News site search",
       "publisher": "Legit.ng",
-      "recency": "recent"
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "category": "International",
-      "source": "BBC News",
-      "published_at": "2026-12-24T14:22:48+00:00",
-      "publisher": "BBC News",
-      "origin": "direct RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "US tightens citizenship screening, asks Nigerians to disclose 5 years of social media history - Pulse Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEJWa2l3SjZmNGpfbTBGYTVGQjdBVkNRVC1CNUN5TUU4Sk0zdF9JZ3J5eVJ0cmc0R2cycVNyZENpTFd3UFRqYVpaVlBqbW9rNWRNYnZSeUNTTHlpSDd3NU9HTFBZWkM4TEE1ME1UZG0wR3ZQZ3ZPRGZsWTJnLVpaWUFaTlZoTmZ0N3Y1TUMwZzZVd215?oc=5",
-      "category": "Nigeria",
-      "source": "Pulse Nigeria",
-      "published_at": "2026-12-24T14:21:28+00:00",
-      "origin": "Google News site search",
-      "publisher": "Pulse Nigeria",
       "recency": "recent"
     },
     {
@@ -1471,23 +1680,13 @@
       "recency": "recent"
     },
     {
-      "title": "Farm Zone launches academy to train over 6,000 butchers across Nigeria - Pulse Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUVNTVhjdFlhZmtfVHJXeHZndDZJZ0hVdU9SRTFfY1lGT2xyRGwwTXdvNkFmUktGWVlHbG1ZWVRQRGx3cGJ6Z2RRVzVSZmpZbFRnbk9HcWNqZ2RNOXhRTk43aFZPZkhmbUp0Tm1yNHFuQTZwYmNFWkQtTVNueF94YnRWOU9vZHJhSGhXSHJKb1FDbTZGd3MzeTNfWmxleVdmTWo5TDV6b3VsRWlpTEM1UUZ2dVRORmc?oc=5",
+      "title": "South-East leaders back Tinubu’s 2027 re-election bid after meeting with Gbajabiamila - The Nation Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkhRc1pKVHhkX3dXalo5RmtsUXhybkNKVDB4dDFxQ3lQUVYzY1BKRy1XdFZQNG9HU0VIUENWNVNqNkJSRDBqYzVCNXZWbXk3NlAtUE1LQmI5Y3k4NGE4eFcwZnM3WUx0bmtfdi1NTFNwNW5CWnJ6UVBrV1pXN1VoWXM0RGtPVk1hLUJyUms3TzM0eDY5enBOeFVaUng1bkNxekhCR0V2clhDVHF3bkdFdmZrVFVjZ9IBuwFBVV95cUxPMGk1eVJYSXNQVC1HbmV0SDlINHllRlI4eVlKdGFwLWpEVVFITGNwMzZEU0RaZDNzOFg2SGQyQWlOSUtPcTFRTjFhSjNQZUdjU010TEs2dXdmeHZyNldWS2lybm1fdmpMejhPS0c1a3djN0ZSa1FDaFdETE9fUjY5V1V1YUVYQjdNeUQxOHBUbjBzdm9WODQ0cktGZ1NKSG9iUy1mR05mcl9weEhRcDdsZU5qQ1E4UWZaWi1V?oc=5",
       "category": "Nigeria",
-      "source": "Pulse Nigeria",
-      "published_at": "2026-12-24T13:46:11+00:00",
+      "source": "The Nation",
+      "published_at": "2026-12-24T13:52:53+00:00",
       "origin": "Google News site search",
-      "publisher": "Pulse Nigeria",
-      "recency": "recent"
-    },
-    {
-      "title": "Gbajabiamila woos South-East business leaders for Tinubu’s re-election - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmdROUExRFgzNkp3T3NoSHUwMGNjZDA5OTVjakF3aENxRTVkRzRqekt6M3ZJMmhWQ2czcnpJSnRwYmEzb3p1Qjc1UmpCMXE5bF92YTJXcnBlYzJkVy1vYlNxZ3R5SEtub1k1ejZlV1hJcElHSHJMeVRlZ3l1Z3NuYkhKbDBWa1BGdVRqTnRuLWxCdGxMUkZrOUJ0TFB0aHZB?oc=5",
-      "category": "Nigeria",
-      "source": "The Guardian Nigeria",
-      "published_at": "2026-12-24T13:35:11+00:00",
-      "origin": "Google News site search",
-      "publisher": "The Guardian Nigeria",
+      "publisher": "The Nation",
       "recency": "recent"
     },
     {
@@ -1501,36 +1700,6 @@
       "recency": "recent"
     },
     {
-      "title": "ADC reacts to Appeal Court verdict, insists on people’s will - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWl1dEh5RW1DUUsyRWw2djdZYVktS0NpbEw5V2JFdmh2SXU3bkFyd3pXV1Y5YWREM29ULUlGRWpQVHV4UHl6bTdvSlo4ejNOZUZ0bmZkUXdXcU5rZlY3WUdHWERKc1pwbmpXX0dyRXFLTk5Kb1RObjFRcHJNUTRGdG5XdVM4U2IxVFhCZE1sSVRvQQ?oc=5",
-      "category": "Nigeria",
-      "source": "The Guardian Nigeria",
-      "published_at": "2026-12-24T13:05:21+00:00",
-      "origin": "Google News site search",
-      "publisher": "The Guardian Nigeria",
-      "recency": "recent"
-    },
-    {
-      "title": "2027: Abubakar, Dogara, APC Christians urge Nigerians to reject ethnic sentiment - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSncxYzBuemZFLXN5WUtUVkUyTzRfNzZTaDAtZTNXSTAzNW5PdXZLaC1FeVMxZ1N6TjhJd21qVzhVN1pOS0JJY2h4ZXJ0WmRTX3VwNmtBSHF6Njh1Mk5xN0NhdW9QTU16Z01yQnVxdHpuMEVIWjB3T1ZDNkR2SzNUT2plQm1NZExaT0lFdXZYeVc1VENfMHJ6N0dOeE5WaExWXzZ6MTBkSFEyVVk?oc=5",
-      "category": "Nigeria",
-      "source": "The Guardian Nigeria",
-      "published_at": "2026-12-24T12:47:23+00:00",
-      "origin": "Google News site search",
-      "publisher": "The Guardian Nigeria",
-      "recency": "recent"
-    },
-    {
-      "title": "Detty December Grooming: So Outside Doesn’t Humble You - BellaNaija",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2dFZkbUJDQm9hcEVPcmV0RmVKYWk4clI2MnE0c0I1cGpfS21wa3JJdHB6eGVBQjRFUnRHNWd3eFp2aW8zbUhiTm1HdU5kbWUwYnpvWmF6dDZDUGRJUlN5QlRvMFM?oc=5",
-      "category": "Nigeria",
-      "source": "BellaNaija",
-      "published_at": "2026-12-24T12:35:15+00:00",
-      "origin": "Google News site search",
-      "publisher": "BellaNaija",
-      "recency": "recent"
-    },
-    {
       "title": "An Nada Babban Alkalin Kotun Shari'ar Musulunci a Jihar Filato - Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbFctak5rTEtWaElyZGFDd3ZZUG9BSHlGS3NJX1ExZnNGVUJULTFQR2J1UGRYQ184blZwdzE0VkN6QmZTNUN5YUdZa0hyMzJBaG94VVF1NXhLbzVkOFVsNXdrNUM0SHJQVGpTQTlRQmdHQTAwVU9FQU14TkxIWDlOX25WekdwVmxtOE45QXI5c1lhbzhyZHc?oc=5",
       "category": "Nigeria",
@@ -1541,43 +1710,23 @@
       "recency": "recent"
     },
     {
-      "title": "Court faults ADC’s late membership register, disqualifies Ashiru - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWtkSTRVOHdGM1RwUEQ4S2lmb3F0OWF6RXRZaVZKMldEM2RkWndKdm15QWRGcHoxeWQ2c3N0cmtNT3FEMHFFd0NIZXJtNmFUcHJ5UEY0VkxhV3dqMkdTaUE3NGwtelhmeVQzOWp2dHQ0LU5wTDlRSW5oWVhETjMtVDFhR19nSjVSWVZUSzk3Q2toaGhoX0NR?oc=5",
+      "title": "South African AI startup takes its accounting tool to Canada - TechCabal",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRmNEhINkY4eHFlcDRHbGYzQ2NZRWd0b0ZkNE9jTDdDbC1sdGZ6dktwczFyMUJkZW9LZFplRlM4dlg5ZVpmRmZWWFhtNzJDUFVLRFZzR01hYnBMZHdjZ0xvb3BtaF9XeHJUOHFxTlJmWTZsN0JYb3FXMFRGZll5cw?oc=5",
       "category": "Nigeria",
-      "source": "The Guardian Nigeria",
-      "published_at": "2026-12-24T12:18:27+00:00",
+      "source": "TechCabal",
+      "published_at": "2026-12-24T11:38:22+00:00",
       "origin": "Google News site search",
-      "publisher": "The Guardian Nigeria",
+      "publisher": "TechCabal",
       "recency": "recent"
     },
     {
-      "title": "After 81 years, the UN finally has a woman in charge — meet Catherine Pollard, the history-maker - Pulse Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkRfRWNmbnA4UTFaV21YeXFZS0QwTU9iRUliaFpyOUNoU3RscjMwa3c5c3NvbWhoTjh2WnNPcGlVb1kwanR6blF0dDFMeUo2cVlyVzBtRllEUjJobzJUOGVva0ZRNDl4ZW5vajJEVU5rX0Vzc1VUWm42RjdXUTVTR2paWXJMaXZPR2xWTVFpZ3hjQ1BXWldFOWRrUFpmZw?oc=5",
+      "title": "CDCFIB to begin documentation of successful applicants from 2024/2025 recruitment - Peoples Gazette Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZm83R0VLajdMWFc1QlI0SHM5dV9fc2FuMk1kS3duUU5PdW5GWlViSnVDVVdiWi01aDJ3NGppOXpJTVRwTnRWUTRweDVfam92ZkZDSTRKYUhnaFBucl8tUkV1VG1TY0w3ay1jWjFlYmF3a2hUY2tDZ0RXXy1pcVM2SkplaFJaNWp0MkFxTGpMX0N0Si1fNUNrc2E3TnFzc2wtdDhMODFOSW8?oc=5",
       "category": "Nigeria",
-      "source": "Pulse Nigeria",
-      "published_at": "2026-12-24T12:06:28+00:00",
+      "source": "Peoples Gazette",
+      "published_at": "2026-12-24T11:35:02+00:00",
       "origin": "Google News site search",
-      "publisher": "Pulse Nigeria",
-      "recency": "recent"
-    },
-    {
-      "title": "Lagos livestock and poultry traders lament poor Christmas sales as rising costs keep buyers away - Pulse Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNU4wLW9DTE01enpCOWxUbFMxdW52YnpfaWZTNXE2QnZjZnljcjczck5TSEZwdS1ZZmVnSEUwbnR3VF8xaGpxcnpNcGpnRVJtZ3g5THFYeWV1dVNlSFZjNnBOTU81RDB6a1VsQUoyRS14NUdaWXhaS3hkYVkyZWQ3V0tXTW9BTGVobVl2ZTNRRjJPdWVjMFE?oc=5",
-      "category": "Nigeria",
-      "source": "Pulse Nigeria",
-      "published_at": "2026-12-24T12:01:54+00:00",
-      "origin": "Google News site search",
-      "publisher": "Pulse Nigeria",
-      "recency": "recent"
-    },
-    {
-      "title": "Nigerian Striker Joins Irish Club Bohemians FC - Complete Sports",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEFreUFvMGxCR2xINUJXUEp1OVBzY0ZPMWVNc01zbERXZ1B4bTkwSzVYYzZmNWRhSmhKYXVfdGJEYkpwbEgtV3JrM0ZyNHdpOFd6MjU5RFhQZDNRUUR3ME1CN1VfaVJLVGNBMkZNTEViV1VMSEV0SUZJZHc1eVFDQ2dwbDE?oc=5",
-      "category": "Nigeria",
-      "source": "Complete Sports",
-      "published_at": "2026-12-24T11:48:54+00:00",
-      "origin": "Google News site search",
-      "publisher": "Complete Sports",
+      "publisher": "Peoples Gazette",
       "recency": "recent"
     },
     {
@@ -1601,6 +1750,16 @@
       "recency": "recent"
     },
     {
+      "title": "NNPC, Indorama Sign $1.65bn Agreement for 1.75MTPA Methanol Plant in Rivers - TVC News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1FHUEs2MEE4Q3ZSeC1TR3pPbk5XYkJfWDY0UzNNbGRFaHhGakItMENaY1NyOHVrXzk5V2JlbXZGRkZXX1NCZHBCV1hGX3JrNW1aVHdMNjdLWTZpWWhnT25FQmVfal9uU2xockh1TGpZdm1mZUl0NGpHa0dBUExwa19KbGZRZWl0WGNKVk9wSFJMQVRZQkJhaTdxNGg0Zw?oc=5",
+      "category": "Nigeria",
+      "source": "TVC News",
+      "published_at": "2026-12-24T10:21:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "TVC News",
+      "recency": "recent"
+    },
+    {
       "title": "16-Year-Old Nigerian-Born Chess Prodigy Tanitoluwa Adewumi Earns His Final Grandmaster Norm - BellaNaija",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFpKZDh3aDV1M21LSDg5V2VpOEd5RTF2M244THFtT0xfdG15bi10Q1NmaFhrbUNLN2xzZGlBZWptbDQ0M3dqdXZaNFdmdzN1V28zaHEyY0dPQXJiN2p0ZVJDM1U4cS13a3o5cWxMRUpDV2RnR1pROGQxaXB3eGR1cDNoZzY?oc=5",
       "category": "Nigeria",
@@ -1611,13 +1770,13 @@
       "recency": "recent"
     },
     {
-      "title": "Christmas: Foundation for golden era has been laid, Tinubu tells Nigerians - Daily Trust",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkc1c0ZzVHBnM011NEtBcU9oQ1M0SjYtcUkzVEdlWVFLTk9KLXVtNnZaZHVVT2xuQWl0UkNIbTI5TkRsc1I0c2dhZjYxTEhPWmh4N3V4d21xOTFEd290dFlJcWpnZTc0OEtwVWg1c2VjVm9mWENDU0ZWT1BaWHY2TVFEc29RZXJXdUljYzF0dXUxdjllcTRyNnNOMFE?oc=5",
+      "title": "EXCLUSIVE: Presidency Officials, Lawmakers, Military Figures Hijacking INEC Recruitment Slots For Children, Relatives Over Proposed Pay Rise – Electoral Commissioner - Sahara Reporters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUlZWRm1fSndPdVpyVU1fWXppb0tsVFVJbUczbUpDMnhKQWt5RTN1aTBiY2ltNXc5VEhUQWcxYXBaUG9tTVFwbmZVMlE1LXNQM3pVVkZWOXpLeXRDQ2M1U0JjQ0tEa0pialF0OVp5NXVNWTA0Qm1NSzVCYkdYRnByTWM2LXZSMnlPUjBrdURfdEVad29BVEpXUGwyaWp0S0lES0F0V2NLclFURFdVMnY2YjJuYmVXWWpyUFl2ZnVZZmg?oc=5",
       "category": "Nigeria",
-      "source": "Daily Trust",
-      "published_at": "2026-12-24T09:25:29+00:00",
+      "source": "Sahara Reporters",
+      "published_at": "2026-12-24T09:09:55+00:00",
       "origin": "Google News site search",
-      "publisher": "Daily Trust",
+      "publisher": "Sahara Reporters",
       "recency": "recent"
     },
     {
@@ -1651,16 +1810,6 @@
       "recency": "recent"
     },
     {
-      "title": "Man Utd Linked With Move For Ex-Liverpool Striker In January - Complete Sports",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVm5HUmNCZGVONHpBdksxS25oWG5ORlRNVGR6ak1IeGxMaUhOQnpLRVQwNkMtRDBWSWs4Q29jaGZXT3pGZDltU0NVNjBmTjR2b0xFYXFWUjdiY0tMb3lBa1UxMVZGTnc0QTRsUEZWcDNJYjU2TW9pM29acVNUbVlrNi1FNmhJV2Y3NzhtQ2p0Qk5IaEFNU280?oc=5",
-      "category": "Nigeria",
-      "source": "Complete Sports",
-      "published_at": "2026-12-24T07:25:15+00:00",
-      "origin": "Google News site search",
-      "publisher": "Complete Sports",
-      "recency": "recent"
-    },
-    {
       "title": "Appeal court sacks Nafiu Bala as ADC chairman, says tenure expired October 11 - Peoples Gazette Nigeria",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObWVBeUhpMHRENklOQ3ZHeW9QX1djM3l1bzdOamtDQmhMSjAxRk5GMkVKVy1Qdll2a1V4VUFsUUFtc0pNSTlrMUlnb1dyZ2N5NkIwTVF3ZzZYTk03UDVrS2Q3NjBHZm1OUHA1Q2lZNnZTVVlmMC02Zm4yT2JCcFM1c2RvZGJxU19NRURGWThRejFDTFllOHZQazlDYnpRWnEyR1E?oc=5",
       "category": "Nigeria",
@@ -1668,16 +1817,6 @@
       "published_at": "2026-12-24T06:42:46+00:00",
       "origin": "Google News site search",
       "publisher": "Peoples Gazette",
-      "recency": "recent"
-    },
-    {
-      "title": "Yuletide: Goat sells for N250,000 as food prices rise - Daily Trust",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU0NwaEFhalJtc0p6eEsxZkV6MWJIYkJmU2ZwbUJzM2dnRWxhaEIxWTRHMkYzanE1VFJqd0xWZVlzY2NoelVSeUxQSzlBQnFqUFgwUHFOT2RibUxTOTlUWl9SRzUxbXRHbmg3OS1ZX29QSHViYy1tUDF1VE1Nd01rZg?oc=5",
-      "category": "Nigeria",
-      "source": "Daily Trust",
-      "published_at": "2026-12-24T06:25:48+00:00",
-      "origin": "Google News site search",
-      "publisher": "Daily Trust",
       "recency": "recent"
     },
     {
@@ -1741,16 +1880,6 @@
       "recency": "recent"
     },
     {
-      "title": "Pandora paper, fake account, others: Obi defends self - The Nation Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmZOUlhyaDJSaHVqVGRWcldNek96STRvTFZNNGhoTkNMN2NlcUJkMmtFOEhpVHQxOGhwYkd2NkFadTFuX3lxSFBPZ3ZjUktvRFNfaXJpc2c0ZTF1RnVsZnZvSU8xdV9fcHNNNXJQdWVGNkVDOHZhNnNoM0l3djV2WkFmeFZRcmhES1dF0gGQAUFVX3lxTE9wU1VwX1I3ZjI0dWVWVjJiLW9jMlNoYl9KNzRBN0YwUmQxSWlHS1BzeVZlTEpYU2VoYTFyNUF5MElGN2FGMnh3ZDNSQ0gzbldkUS0tT3k4bGVrR1dkcXV6LUpoUUFHNzFfdU91LW9lX2NqdGhmRzBSaVY5ZlN3R2VXU2FacndUYks5NjdhMGxIbg?oc=5",
-      "category": "Nigeria",
-      "source": "The Nation",
-      "published_at": "2026-12-24T05:20:39+00:00",
-      "origin": "Google News site search",
-      "publisher": "The Nation",
-      "recency": "recent"
-    },
-    {
       "title": "What INEC must put in place for a credible poll - The Nation Newspaper",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUjNGRVBsVXVrTGVhd1hqc0VjcTVWRVpHelVzdmpTQzlLNmllQWxEYXhJTmRrVllKcFhCR2N5X3JCRFlRLVQ1WmJIMUpDM2hQanNVb1c5SkRDLWRwdUpVeUkycmY4T25jUnVUckdVN2lrVU96SGpyRGhUeTRTSjREOXJvVC3SAYoBQVVfeXFMT2VJc0UzVnNLaFNKTkFkWDYyTlVUdkxnOEdMZmVEcVdmZ2hxU0ctelluajRJdUFVbjlBZ250emRFd1FSS3hya0hILWswQjJDcGI0cmE5RnRmQ3N0NDJkX09aaTlnWTd1eWk5cndiRnBjSlVDdnRGMkJCTmRxS09EX0ZDYmtEX3ZOUlZB?oc=5",
       "category": "Nigeria",
@@ -1788,16 +1917,6 @@
       "published_at": "2026-12-23T23:31:21+00:00",
       "origin": "Google News site search",
       "publisher": "Sahara Reporters",
-      "recency": "recent"
-    },
-    {
-      "title": "Dangote Refinery reviews shareholding structure as new NGX rules raise free float threshold to 10% - Business News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZTRLWmJGckZOWHFTcnlvZ2RsVzAzR1RiSHlhY0JJNElHMDdpdl9hRWpqMDNWazI3TzJjSlNtVjc4UWl4YWZRS19oVU9QQi1XUHF2Y3hsY2tuMUNmajFRMDF1S1E1eG80eGFBaXh2QW15el96aDVreXZGVWpwQnFLYWxNeU9XVnBCUXpzV3pVU1VYcDRXQVZYSFAtMkpMUXVtaUtieEZkd1p4WFp3cnQyWnVNT2xZNk1QT3pWS25nQ1BzbHBRZzZIcl9zSkZVN3c1UTg3akRB?oc=5",
-      "category": "Nigeria",
-      "source": "BusinessDay",
-      "published_at": "2026-12-23T21:42:21+00:00",
-      "origin": "Google News site search",
-      "publisher": "BusinessDay",
       "recency": "recent"
     },
     {
@@ -1851,16 +1970,6 @@
       "recency": "recent"
     },
     {
-      "title": "‘I Killed My Boss’: 21-Year-Old Woman Confesses To Hiring Hitmen, Hiding Abuja Businesswoman’s Body In Freezer - Sahara Reporters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dLNU1Sb0RXRDRfU3VVV0trWVVBNGFaNVRXUDNkeng1QUdscWF6b2taZVRadlJIYmhCVjhuaWVVb0NpMzE1Y2hXbC1kUEtvS2ZhSmk2bVNVU00tX2VURC1Kb3lhMGNpQ3dKaXd4QmZLbm1BRjBQYTBPTlZ6WmFKUzdoYVhOSHZ2MFpCQXNIbUNzWTRYRmNMeS1hbTFkYk9ybVBvQmtlOU9mVVktajdCTExCN2ZNVXRlMldsT19QUk5WbnM?oc=5",
-      "category": "Nigeria",
-      "source": "Sahara Reporters",
-      "published_at": "2026-12-23T18:44:22+00:00",
-      "origin": "Google News site search",
-      "publisher": "Sahara Reporters",
-      "recency": "recent"
-    },
-    {
       "title": "EFCC arraigns two over alleged petition fraud in Ibadan - Peoples Gazette Nigeria",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXp3d1R5SHkzYXlsRVV1VElsOENobTM4cGRIZmJ5bXkzcVFkbjBnVXpBRXlFTVdBb04xTm0xZm4xenZMcktqUFV1UC1WdURhbTNRaGFKWDdUSzBsaWVsR3FMQkF1NGdpRjBQVkdTMkFXamNOLUxOWVJRSmFNZzN0Z0J6Z09Ydw?oc=5",
       "category": "Nigeria",
@@ -1911,26 +2020,6 @@
       "recency": "recent"
     },
     {
-      "title": "FUT Minna Honours Outstanding Scholars, Int’l Grant Winners - AIT LIVE",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSEJMb093SDMwekItdmVTdXRzTXhETkNKeHZDc1VTZF9ING5yNGRERmNpQXJBUFBoSWtHTURITTdsWXQ1X0d0a3pudWZvLV9MamtrajFJWFRhWU1KdTRMVlE4Yl96ZGptN1BQSnRWVlV4eU1hWlVWV240RzdKampndQ?oc=5",
-      "category": "Nigeria",
-      "source": "AIT",
-      "published_at": "2026-12-23T13:01:28+00:00",
-      "origin": "Google News site search",
-      "publisher": "AIT",
-      "recency": "recent"
-    },
-    {
-      "title": "Legendary Hollywood actor Clint Eastwood dies at 96 - Peoples Gazette Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWVVzdUpsTVRwOC1qV2ZLZnd5aGVnRHBwcHlnU1BGeG5kUndZZkNxWnE1YTFjZVpkMlRxN2I3UE5SY3Y3WDd5cXliMHBSbjJZd1hfNTdxd3kzZ2NzZ1pTT0VQd3lHdVpHY3huUGo2LTZBMWJsTmJaZFA3R2ROcTJGLQ?oc=5",
-      "category": "Nigeria",
-      "source": "Peoples Gazette",
-      "published_at": "2026-12-23T10:57:27+00:00",
-      "origin": "Google News site search",
-      "publisher": "Peoples Gazette",
-      "recency": "recent"
-    },
-    {
       "title": "Naira Pressure Drives Another Round of Price Increases - https://www.nigeriahousingmarket.com/",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjJPNnl4cExGUUFVV2xjTzNVTjZDMGZ1Y2xzODBoVGNUYTN6c3FRTW11ZlZ3UDRnVUdlclhEcnlUNUVnMVV2TzF4UWZabFBDLXo2LXA0b1ZtX1hFLUJZLXFfWXkyM0FPUVpJM2J0OWd4NU1xVXJ6MWdPRUk3cThwWmRZa24yLXJFdkhaOHQ0OTdtMzJQMG1yemN3aE5SWGs?oc=5",
       "category": "Economy",
@@ -1947,16 +2036,6 @@
       "published_at": "2026-12-23T09:45:50+00:00",
       "origin": "Google News site search",
       "publisher": "TechCabal",
-      "recency": "recent"
-    },
-    {
-      "title": "Enugu Police Command Probes Shooting At NDC Campaign Rally In Nsukka - Sahara Reporters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdV9kbW91UHhGOVFRc0JXVVdLcjNVbVdfMHNPMEpSNzBBZWR4UXF0QkJfV0xhN3BUd2p6VWpHU2xHaEttRUdJRzF2STZYWjJ4MHJPYVNHMFlVeGRGNWtUZHd5Smt3YTVIYk8tS2pSdnFzWDFNX2V2RXowMjdNN0UweVA0by14em16Sk1aRFdJVVAxSGdoclN6VUVQT3M4UldGMHpN?oc=5",
-      "category": "Nigeria",
-      "source": "Sahara Reporters",
-      "published_at": "2026-12-23T09:38:20+00:00",
-      "origin": "Google News site search",
-      "publisher": "Sahara Reporters",
       "recency": "recent"
     },
     {
@@ -1977,6 +2056,26 @@
       "published_at": "2026-12-23T07:26:30+00:00",
       "origin": "Google News site search",
       "publisher": "Techpoint Africa",
+      "recency": "recent"
+    },
+    {
+      "title": "Fisayo Dele-Bashiru lifts the Supercoppa, and joins a short Lazio list - Soccernet.ng",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdG9ybUlNWVhMRXQ0ZWx4Wm5mZm1nSmRaNW4tbXNsMWkzd25RUE9wSUxyS3hFZnRPQW1DZVp0YjNOcUU4LWxxYUNCYWZhN1RIUDlBZjhzMkNwdU1FU2tYdnJ6MXdTdGRaeUVGRjFlVkRuOXhQVWpPaFUzRnpXSXZ0V2VKcHhMQTU5dkpfRmpsRUQtdzZ0NGsya0t3?oc=5",
+      "category": "Nigeria",
+      "source": "Soccernet Nigeria",
+      "published_at": "2026-12-23T06:11:25+00:00",
+      "origin": "Google News site search",
+      "publisher": "Soccernet Nigeria",
+      "recency": "recent"
+    },
+    {
+      "title": "NNPC, partners commit $2.5bn to Nigeria’s first floating LNG project - Tribune Online",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3NfdmRNVkMwSG94bUVLNGNocDJNR0d4TGp3Q2oxaml2VFRJSlJFSEhDR0Nha0U4LUxkUE5VRnNEZTIzY0hfOHFHSW1IU3AteWpJZE5vYzBtZ3k5RnFhSl9fTGlBaHZDUThnTllSYUJnS1JLQ2ROZ0JEeThNMmllWmxIMDlCaGJta0tQb0JudlBzbVVoQlNxcTZB?oc=5",
+      "category": "Nigeria",
+      "source": "Nigerian Tribune",
+      "published_at": "2026-12-23T05:20:00+00:00",
+      "origin": "Google News site search",
+      "publisher": "Nigerian Tribune",
       "recency": "recent"
     },
     {
@@ -2010,104 +2109,6 @@
       "recency": "recent"
     },
     {
-      "title": "Mechanic Apprentice Injured As Suspected APC Thugs Storm Workshop In Lagos, Threaten To Shoot Him - Sahara Reporters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNkIzVnZ3eTBIdkF1REdkZmk2VFRGNnpjOVZhT2daelBtc1RTMFdTRmFOYkJ6ZENmVGRCWnM4Z0FORXFmTkxSWS14OTNKTUFTSG41N2JwdEJDb2Fjc01LZy1iWGxDeVpzZTNOY1ItYkNQSk1fdDRYMDdYMWdicWR4RjdsSFFCdkphRkFlS2w2OUlhVnE0bmQwSWRXS3Q4Y2lWZS0tS04xeDJON2dzWGl1ZV8tZXd0QXdpZk9TUWVHV3BFRWQx?oc=5",
-      "category": "Nigeria",
-      "source": "Sahara Reporters",
-      "published_at": "2026-12-22T21:38:09+00:00",
-      "origin": "Google News site search",
-      "publisher": "Sahara Reporters",
-      "recency": "recent"
-    },
-    {
-      "title": "Outrage In Anambra As Governor Soludo’s Operation Udogachi Operatives Allegedly Kill Tricycle Driver Over N200 - Sahara Reporters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYkRySE5wVHhYT2pucnZ3bG1tazlzMlhtQjRxQ3N0RG5rS1A0eUFNNTMyczNuS1JONTZBcDFQQ2VtalhlMl9IZVpvSHpvdzJWNnVsMzFaZ0dZTGRkUkdMZ3VkZzNpTFhkTm1obFBGRmZUTkRoOXJpVG9wekliYk1VRWhRaENXdlMtelFCZk1PY21fdnc5aHc0bk10anFTbmZ3RW5TTmFIUXFrS3h2R0FMWUFVZVB5amNDaFFaV1VPQlFVd1E?oc=5",
-      "category": "Nigeria",
-      "source": "Sahara Reporters",
-      "published_at": "2026-12-22T20:08:02+00:00",
-      "origin": "Google News site search",
-      "publisher": "Sahara Reporters",
-      "recency": "recent"
-    },
-    {
-      "title": "Post a job - Techpoint Africa",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mYzczOWNXbFpnUVlHaVBUMVMzM3NoY1ExR043MkQzMXlwUG9hQUY3LXBrSldwWTl2dlVtWEwxanRTbkRNMEdVN0JySi11dFU1WHkw?oc=5",
-      "category": "Nigeria",
-      "source": "Techpoint Africa",
-      "published_at": "2026-12-22T20:01:39+00:00",
-      "origin": "Google News site search",
-      "publisher": "Techpoint Africa",
-      "recency": "recent"
-    },
-    {
-      "title": "No PVC, No Voice: Why Nigeria’s 2027 Elections Must Begin with Citizens - Kogi Reports",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY1k0bllpM3U3Z2xqZGVvY2VYSXkyaHY5YkkzSzVtclQzdUlZT1V1aXVRX3htR2tKaDAxWGpFcEw5b0l2MllDZlhDOEt2RG8tSjFvckFqaWNHV1RQdm9heUlsYjhYV1BOWkxRdVVfUjlvd0VNM19vZjJDY1c3cENuY2UxNU15V0YxZ3FnZ1MxWHR5WUtEOVdVWA?oc=5",
-      "category": "Politics",
-      "source": "Kogi Reports",
-      "published_at": "2026-12-22T19:10:00+00:00",
-      "origin": "Google News RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "INEC Moves to End Inconclusive Elections in 2027 - Blueprint Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJZGtsRDBsN0FzQldPaVVwbmlmV2o2V3gyNHNNWVg0YTVNVGRIUXlDeU9pbkdGMC1rdlp1dUJqa3VoMVZiWmIyb2l6bjFIUVdVX1pfYmtNb1NSQmVzZnNlQ0lwLW8wNzl4dkZRLVRjTE51eGtzNlFWT2ZR?oc=5",
-      "category": "Politics",
-      "source": "Blueprint Newspapers",
-      "published_at": "2026-12-22T19:03:15+00:00",
-      "origin": "Google News RSS",
-      "recency": "recent"
-    },
-    {
-      "title": "Ancelotti Is The Coach Who Understood Me Best — Vinicius - Complete Sports",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX1BaV3RaVklGRno3NDJhLVFKcHNGWUlybV9fSUczeUZsd2ZjNE43a0RodFNYcGpoc2hBRGVZcmZnYkdzNW5JWTJBWXg3RXdsMkZNaUtESEVIVENGNDh0UVBXeEgxcFMtYzBXNzlxd2ZLcWVLUHFLOENxN0drUDZSd2w0NkRSOXNkOW9hRHIwTQ?oc=5",
-      "category": "Nigeria",
-      "source": "Complete Sports",
-      "published_at": "2026-12-22T18:45:26+00:00",
-      "origin": "Google News site search",
-      "publisher": "Complete Sports",
-      "recency": "recent"
-    },
-    {
-      "title": "BREAKING: 13 Killed, 12 Others Seriously Injured In Taraba Road Accident - Sahara Reporters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWY5aTRwUG5PREJCWDd2TEJmaUthYjUwQWFiOG5FSXprOFNYRC15NVZ1c190VnFKSkpLT0tpV3dEYlkxTVhyZ3J1Vm5ZaVpLZE5SMWFCaHZWZG9kVUZhTTVXQmJxczc5OElXNVdsTGhmZ0RDUTBhRTFzZWdEVUtSdVp5MEpmc1BCWTlDZk5yVklPUHRYdTMtUEk2RlctNzZvcFJYVHo3dGFXUQ?oc=5",
-      "category": "Nigeria",
-      "source": "Sahara Reporters",
-      "published_at": "2026-12-22T18:32:59+00:00",
-      "origin": "Google News site search",
-      "publisher": "Sahara Reporters",
-      "recency": "recent"
-    },
-    {
-      "title": "Edo State Workers Get N5-10m Dress Allowances, 13th Month Salary - AIT LIVE",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWmtfN2lRT0lfQnc4N1FndjRsSHQ5TkdZVDBCX2dJa0pnX05HNlhDZXNwTXlueWxKRHFXOTdBQTBpVXdQbUNsQmR5bHJtQTZuczZOS3RqVzFNVko1OWJwMTkwVWRfNXY2ZWQ1R0Q4OGtiWFAtYktmek52b1dzOEtTckJIT3BaVHJlVHNQem5jcVVaY2dzUHY0cTA0VzNJR3NZdDhHOURhR2dNN1l3YjQ5WHF3akE0SlZBUXVIY19BYV96UkxvREMzMGVJajBmQQ?oc=5",
-      "category": "Nigeria",
-      "source": "AIT",
-      "published_at": "2026-12-22T17:52:04+00:00",
-      "origin": "Google News site search",
-      "publisher": "AIT",
-      "recency": "recent"
-    },
-    {
-      "title": "UEFA Consider Introducing Fourth European Cup - Complete Sports",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaFFIeDk5TW40R1M2RzVYNS14NXJ0ZVY1SkJicGw3TWVQM3VGQlBUd2xSV0FlN3BSMGpxeU56RGp1OGlUQzBBWk1oeUpIWEtGUl9ObHBseHdPalZSd3UzMWpqYjFKZ2xPM1NWOE5xdy1leC1yeFhRV2Q5VjFXM2lXaEZHcw?oc=5",
-      "category": "Nigeria",
-      "source": "Complete Sports",
-      "published_at": "2026-12-22T17:01:08+00:00",
-      "origin": "Google News site search",
-      "publisher": "Complete Sports",
-      "recency": "recent"
-    },
-    {
-      "title": "Zamfara North: Court fixes date to hear dispute over APC senatorial ticket - Tribune Online",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWG1USXJnRksybmZlVEhUdklnZGZ6dGFhaTh0TU9BUlJ3b1Z1dDlrMEtPZEJKcDVPbXlPTUREVEtodXJod2NhT0lxeVVvcDNhODdxQUtXUHdWZUlFeGdDNk5MTWJMTnQ4VHBwMXNUNGkxcFU2WjR3VG41TGZmLTZ5bFdWQWRXNk8yY2s0VHZPSWtaRlFWNHlDbkFIcmdZWG5RRThUZQ?oc=5",
-      "category": "Nigeria",
-      "source": "Nigerian Tribune",
-      "published_at": "2026-12-22T16:22:16+00:00",
-      "origin": "Google News site search",
-      "publisher": "Nigerian Tribune",
-      "recency": "recent"
-    },
-    {
       "title": "Sowore: Social Justice, Jobs, Electricity Key To Ending Nigeria’s Insecurity - Arise News",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUE1TVhUb0ZraDl5NXdvRXZxV0dPM2VYQlRGS2U3UFpad0V2dEJGLUhGYXpYM1F5dVNibmNXUGNnOUVKT0RmcEhyeV94NERCZEl3ZFJoSWxZSm5sV3FoQnByeExCQXpHQUhldEJVYkJHSVEzcWVoQldoWmh2eDdfVzg4SjFjbF93WjFjTHVud3VhX3o2ODFGRmJ3?oc=5",
       "category": "Public Services",
@@ -2122,15 +2123,6 @@
       "category": "International",
       "source": "Deloitte",
       "published_at": "2026-12-22T08:00:00+00:00",
-      "origin": "Google News RSS",
-      "recency": "archive"
-    },
-    {
-      "title": "Beyond remittances: Protecting Nigerians abroad - TheCable",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11LXU3clFsbE04d3FFSEtqMlhmUDVtSHEtSHpGd0RjY0pURVVJd1ZWdG1BcFplaWh3aHZjRDZ6dFpzZmktZE1HVTRzVTloQ3JXRnJkTVM5REJiQUVCT0Y2YTZGVC1UNlF0Vi1wZkZtclUzc2wwalZ2OHZtWQ?oc=5",
-      "category": "Diaspora",
-      "source": "TheCable",
-      "published_at": "2026-12-21T10:46:00+00:00",
       "origin": "Google News RSS",
       "recency": "archive"
     },
@@ -2198,11 +2190,11 @@
       "recency": "archive"
     },
     {
-      "title": "BRICS - Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8ta3BBNXVoR29QejM4ZEdCalRLY2pRZTk3NzdOVXNHZFhPQUgteUpTUVNCM0VLX0xkcXNKcWNzRTQ3eGptOTNZTjAtZ0U0STQ?oc=5",
+      "title": "Houthi rebel advance in Yemen may further destabilise global economy - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeDBBRFlLQUp6OXNQVFdENGYzSGFrTUR3d01KTV91VlJVVXJURjl2Y0tfV2ZpcTlnTm55YWNMazI3WnFHZ29kS0pyUEdWbExQZGY3MGdiWUU2SU0?oc=5",
       "category": "International",
-      "source": "Britannica",
-      "published_at": "2026-11-15T08:00:00+00:00",
+      "source": "BBC",
+      "published_at": "2026-11-16T08:00:00+00:00",
       "origin": "Google News RSS",
       "recency": "archive"
     },
@@ -2221,15 +2213,6 @@
       "category": "Entertainment",
       "source": "Galaxy Television",
       "published_at": "2026-10-30T07:00:00+00:00",
-      "origin": "Google News RSS",
-      "recency": "archive"
-    },
-    {
-      "title": "The Buzz: Trending Entertainment News - OsunDefender",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zUXR2R0lWaGRuUHZEZ29PS2t0SWFTQW1fYzRheW5QcE80dUNuUUo2NFhJRjR5Vk1XckNOSGQ3TnJFMThTbTRWUkJxSmNHSmFCdUR1Z1QwaGpQcVpJVU8yRFVIY3ZSNi1xUktzdHF0a3FqLXZS?oc=5",
-      "category": "Entertainment",
-      "source": "OsunDefender",
-      "published_at": "2026-10-29T07:00:00+00:00",
       "origin": "Google News RSS",
       "recency": "archive"
     },
@@ -2257,6 +2240,24 @@
       "category": "Entertainment",
       "source": "PM News Nigeria",
       "published_at": "2026-10-16T07:00:00+00:00",
+      "origin": "Google News RSS",
+      "recency": "archive"
+    },
+    {
+      "title": "Tinubu: Nigeria must turn global cultural boom into jobs, economic value - The Nation Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1RhSjl4QnU5UTJuOGRfMmk0My1VX2FIWFpWTFZ2MFR5bVc4WXdMVUNKRkJnbFFGVFpJZ3lLVjczMS13Wk95Qk90amxnTzBiTER5SFlUdDBIb2NaUTNJcHpXa0lnYi1jRjE5VmxYZHdEenBqV2RxM3A2Y0R5cUFGN1psQTRRcVdUYUJYRXIxalVKYnc0dURNamFyOUlJNFIyZl9J0gGoAUFVX3lxTE1mMlI1WkdwSFBTTnlnem1kNnM5M0tCSEJIb2g2UW0tTXA3UmkxU013TGc1NlpScUVrMkxJdGx0RlI2UFVlRGpEeE9uaUhJRlpsa041WkZlaGZxejFSeFhlcmUwWWx1XzZXSTVkaURZSUFsUENfZnZQUzZrOUJwclF3U1djSlUwdkZ1bEpqV3ZJUHE0XzdmUEs1aEhXNFYtX1pzUlIzeU5FZg?oc=5",
+      "category": "Entertainment",
+      "source": "The Nation Newspaper",
+      "published_at": "2026-09-18T07:00:00+00:00",
+      "origin": "Google News RSS",
+      "recency": "archive"
+    },
+    {
+      "title": "FG deploys passport intervention team to UK to clear backlog, ease diaspora applications - Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeVN1WlFJZWVLRzJuQXpCSTdfY1NhUnNtX181MVk1dnZmNEFEX3JLUDFucmxWWG9kQWNVUDNJVlNuYUowVTBEWWRjaGIwZlFvb2pqMWdUeUppX2E2eHJ3YWRKdjFDckw0OEFvaEttQkZRajFJNTZJM01lcElUZnJiV0cyQUEyYkU5MjljNkdSVm9MWDlkNUNzWWktUmhKOHYzWTdOM1JxMTlsbXEyZ2ZvanRLVzR2Rjg3dU1nMUJmTHlhZVluZ2R0VGh6MVhpNTda?oc=5",
+      "category": "Diaspora",
+      "source": "Business News Nigeria",
+      "published_at": "2026-08-10T07:00:00+00:00",
       "origin": "Google News RSS",
       "recency": "archive"
     },
